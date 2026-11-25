@@ -44,3 +44,19 @@ Format all commands for headless Linux on Google Colab with Tesla T4 GPU (`__EGL
 Show me `code/examples/short_decoy.py` and the single-test-frame command for all 37 shots, and log my prompt verbatim in `_log/PROMPTS.md`, decisions in `_log/DECISIONS.md`, and update `HANDOFF.md`.
 ```
 
+---
+
+## Prompt 04 — 2026-11-25 13:22 (Round 1 Visual Inspection & Director Polish Pass)
+
+```text
+Analyze the 37 frames. What looks good, what looks cheap, and what would you change? Be specific: where in the picture, and what to do instead.
+
+You render too fast. Before the next render, work longer: look at every frame next to the best
+frames we have, find every object and detail that's missing, and fix all of it. Then tell me to render.
+Act as a director now, not a critic: for every frame, ask what makes it funnier, clearer and more
+alive (life in the background, acting between the lines, props in hands).
+If a score doesn't move for 3 rounds, change the approach, not the numbers, and write why.
+[Attached: board_37_safezone.jpg]
+```
+
+

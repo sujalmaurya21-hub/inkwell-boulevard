@@ -73,3 +73,39 @@ Every creative, editorial, and technical decision for this Short is logged below
 - **Decision:** Added `code/tools/test_frames.py` to render 1 representative still frame per shot across all 37 shots (accent frame `+4` for accent shots, midpoint `(a+b)//2` for all others) via `code/engine/render_shot.py`, automatically stitching both a clean contact sheet (`board_37.jpg`) and a 70%-caption-band safe-zone overlay contact sheet (`board_37_safezone.jpg`).
 - **Rationale:** Matches the user's request for a single Colab T4 command that catches any wrong place, prop clip, or face-under-caption issue in ~2–3 minutes before committing to a full 1,824-frame render.
 
+## D-15 — Round 1 Visual Audit: Head/Hat Clearance Law (`>= 0.80 m` Two-Shot Spacing) (2026-11-25)
+- **Finding (`board_37_safezone.jpg`):** Inkwell disc heads (`~0.34 m` wide) and Boone's campaign hat brim physically collided/overlapped in `S05`, `S12`, `S14`, `S17`, `S30`, `S32`, `S34`, and `S37` at `0.52–0.56 m` spacing.
+- **Decision:** Enforced `0.80–0.88 m` center-to-center spacing on every two-shot (`0.88 m` whenever `swamp_sheriff` Boone is framed) with verified `HORIZONTAL 36mm` camera frustum lenses (`38–44 mm`) so zero heads overlap AND zero outer edges clip.
+
+## D-16 — Zero Furniture Clipping & Approach Changes in `bank_lobby`, `marina`, `airboat_dock`, `beach_boulevard` (2026-11-25)
+- **Findings (`board_37_safezone.jpg`):**
+  1. `S06` & `S29`: Characters stood inside `bank_lobby`'s green marble writing island (`y ∈ [3.20, 4.00]`).
+  2. `S23`: Hank was sunk inside `marina`'s 3-crate pile with his briefcase buried.
+  3. `S19` & `S20`: A neon-pink Florida tour airboat bench (`AirboatB` at `(1.05, 7.8)`) sat directly behind the floating decoy's head, breaking the dark wartime cover-story mood, and the briefcase was underwater.
+  4. `S02`, `S18`, `S22`: Shooting straight down `Pier1` hid the floating decoy behind the characters' backs (and hid Hank's shocked face in `S22`).
+  5. `S35`: Lateral walk pushed Boone & Teo off-screen left while `extra1` wandered alone.
+  6. `S37`: Gulpy the `pelican` walked below the bottom frame edge — completely invisible in the punchline!
+- **Decision (Approach Changes, Not Tiny Tweaks):**
+  1. `S06` & `S29`: Stand Boone/Clay/Glen cleanly **behind** `Island` at `y = 4.38` leaning over a large spread-out tactical island map lying right on top of the desk (`z = 1.018`).
+  2. `S23`: Stage Hank standing at `dock_left` behind a single clean wooden crate topped with a **popped-open leather briefcase spilling white papers**, lifting the big tactical map cleanly into frame.
+  3. `S19` & `S20`: Relocate decoy to the open east dark cypress water (`(5.8, 5.4)`) aiming northeast away from both airboats (zero pink benches!), lift briefcase + silver wrist-chain visibly above the `z = 0` waterline, and add translucent water ripples + bobbing painted plane-crash wing debris slats.
+  4. `S02`, `S18`, `S22`: Re-stage on a **3/4 diagonal `Pier1` angle** (characters left in 3/4 view, floating decoy + briefcase + ripples cleanly unobstructed on right; in `S22` Hank whips 3/4 toward camera with `fx.sweat` beads so both his shock face and the floating decoy read together).
+  5. `S35`: Replace lateral walk with a dynamic **front-3/4 diagonal echelon marching toward camera** ahead of `BBBenchBack` so all 4 rivals stay big and centered.
+  6. `S37`: Place Boone & Clay at `y = -1.75` (`0.88 m` apart) right behind `BBWall`, and send Gulpy the `pelican` waddling directly across the **top of `BBWallCap` (`y = -2.75, z = 0.68`)** cleanly framed below their chins!
+
+## D-17 — Hero Custom Inkwell-Outlined Story Props for Instant Visual Comedy (2026-11-25)
+- **Finding:** Default tiny `libprops` cards/bills were invisible or unreadable in `S04`, `S09`, `S12`, `S13`, `S14`, `S16`, `S17`, `S23`, `S31`, `S33`.
+- **Decision:** Built bespoke, plum-outlined Inkwell story props inside `short_decoy.py` (zero real words, logos, or geography): `_make_tactical_map` (with red target X, and wrong-way red arrow variant for `S33`), `_held_fake_id` (laminated portrait card), `_held_love_letter` (bright pink envelope + red heart seal for `S12`), `_held_theatre_ticket` (gold & crimson dual-stub ticket for `S13`), `_held_tailor_bill` (0.42 m dangling receipt with red unpaid stamp for `S14`), `_make_wrist_chain` (silver cuff + chain links visibly fastening `briefcase` to `guard`'s wrist), and `_make_open_briefcase_on_crate` (`S23`).
+
+## D-18 — Camera Variety Across Multi-Shot Sets (`pawn_shop` & `police_station`) & Tighter Wides (2026-11-25)
+- **Finding:** `S09`–`S15` repeated the exact same webcam angle on `pawn_shop`'s yellow guitar wall; `S03`/`S25`/`S07`/`S31`/`S36` had tiny distant figures with dead ceiling/floor voids.
+- **Decision:** Cut `pawn_shop` across 4 distinct angles (front-wide with `guard` seated center-front on a wooden stool, left-diagonal barred window, right-diagonal retro TV wall for `S10`, and alternating 3/4 pocket angles for `S12`–`S14` + low celebratory two-shot `S15`); pulled all wide cameras `1.4–2.5 m` closer (`S03`, `S07`, `S08`, `S24`, `S25`, `S31`, `S36`) and added background HQ life (`cop` in `police_station`, `bouncer` guard in `bank_lobby`, perched `gull` on seawall in `S07`/`S36`).
+
+## D-19 — 3D Comedy FX (`fx.sweat`, `fx.smoke`, `fx.burst`) & Expressive `cop_dana` Acting (2026-11-25)
+- **Finding:** `cop_dana`'s blue glasses hid subtle eye changes in `S10`, `S26`, `S28`, and her walkie was too low to read in `S26`/`S28`.
+- **Decision:** Lifted `walkie` beside her jaw in `S26` + added 3D `fx.sweat` beads (`S10` Benji, `S11` Benji, `S22` Hank, `S25` Vivian, `S26` Dana, `S27` Benji & Vivian, `S28` Dana stopping on exact accent frame `ACC_CODE=1309`), added flying paper `fx.burst` in `S25`, added coffee steam `fx.smoke` on `S32`, and drove Dana's acting with high-contrast white-tooth `"shout"` / `"grin"` mouths and a fourth-wall turn on `S28` (`ACC_CODE`) with Benji grinning behind her.
+
+## D-20 — Quality Plateau Rule Logged (2026-11-25)
+- **Decision:** Track Round 1 baseline visual assessment (~5.5/10 — solid lighting/caption safety, broken by head overlaps, desk/crate clips, invisible props, pink airboat, and missing S37 pelican) against Round 2 test-frame board; if any shot stalls for 3 rounds, replace the staging/camera approach rather than tweaking numbers.
+
+
