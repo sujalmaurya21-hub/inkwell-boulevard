@@ -1,0 +1,72 @@
+{
+ "id": "delivery_rider",
+ "name": "Zip Ochoa",
+ "group": "city",
+ "role": "delivery rider",
+ "personality": "Always five minutes late, always running.",
+ "signature": {
+  "prop": "food_bag",
+  "desc": "a kraft food bag with a rolled top; an insulated box on the back"
+ },
+ "tags": [
+  "city",
+  "delivery",
+  "man",
+  "20s",
+  "helmet",
+  "windbreaker",
+  "backpack"
+ ],
+ "body": {
+  "w": 0.27,
+  "h": 0.42,
+  "d": 0.22,
+  "top": 0.98,
+  "bottom": 0.98,
+  "leg": 0.48
+ },
+ "skin": "#f3dccb",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.1,
+  "brow_len": 0.25,
+  "mouth_w": 1.2,
+  "decals": []
+ },
+ "hair": {},
+ "outfit": {
+  "color": "#5ec8c0",
+  "zip": true,
+  "collar": "shirt",
+  "collar_color": "#5ec8c0",
+  "side_stripe": "#ff7a3a",
+  "bottom": "#2a2530",
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#fbf6ee",
+ "sole": "#ff7a3a",
+ "hat": {
+  "style": "helmet",
+  "color": "#ff7a3a",
+  "band": "#fbf6ee"
+ },
+ "parts": {
+  "items": [
+   {
+    "kind": "delivery_box",
+    "color": "#ff7a3a"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.46,
+  "swagger": 0.9,
+  "bob": 0.1,
+  "lean": 0.12
+ },
+ "expression": {
+  "eyes": "wide",
+  "brows": "raised",
+  "mouth": "talk_A"
+ }
+}

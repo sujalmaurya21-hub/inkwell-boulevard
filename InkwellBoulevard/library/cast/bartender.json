@@ -1,0 +1,71 @@
+{
+ "id": "bartender",
+ "name": "Mila Shaker",
+ "group": "city",
+ "role": "bartender",
+ "personality": "Knows everyone's secrets, tells none.",
+ "signature": {
+  "prop": "cocktail_shaker",
+  "desc": "a steel cocktail shaker"
+ },
+ "tags": [
+  "city",
+  "bar",
+  "woman",
+  "30s",
+  "vest",
+  "bow tie",
+  "red mohawk",
+  "teal vest"
+ ],
+ "body": {
+  "w": 0.26,
+  "h": 0.43,
+  "d": 0.21,
+  "top": 0.96,
+  "bottom": 0.96,
+  "leg": 0.47
+ },
+ "skin": "#f0d6c2",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.09,
+  "brow_len": 0.25,
+  "mouth_w": 1.1,
+  "decals": []
+ },
+ "hair": {
+  "shape": "mohawk",
+  "color": "#c23441",
+  "map": "short"
+ },
+ "outfit": {
+  "color": "#3f8f86",
+  "collar": "shirt",
+  "collar_color": "#fbf8f1",
+  "vest": "#7a2f3a",
+  "bottom": "#2a2530",
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#2a2530",
+ "sole": "#7a2f3a",
+ "parts": {
+  "items": [
+   {
+    "kind": "bow_tie",
+    "color": "#7a2f3a"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.38,
+  "swagger": 1.0,
+  "bob": 0.06,
+  "lean": 0.0
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "cocky",
+  "mouth": "smirk"
+ }
+}

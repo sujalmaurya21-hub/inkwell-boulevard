@@ -1,0 +1,61 @@
+{
+ "id": "crowd_shopper",
+ "name": "Doreen Haul",
+ "group": "crowd",
+ "role": "shopper",
+ "personality": "Here for the sale, leaving with three bags.",
+ "signature": {
+  "prop": "shopping_bag",
+  "desc": "a shopping bag"
+ },
+ "tags": [
+  "crowd",
+  "shopper",
+  "woman",
+  "50s",
+  "sandy bob",
+  "sage cardigan"
+ ],
+ "body": {
+  "w": 0.31,
+  "h": 0.42,
+  "d": 0.25,
+  "top": 0.9,
+  "bottom": 1.12,
+  "leg": 0.42
+ },
+ "skin": "#c9a07f",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.08,
+  "brow_len": 0.25,
+  "mouth_w": 1.1,
+  "decals": []
+ },
+ "hair": {
+  "shape": "bob",
+  "map": "short",
+  "color": "#c9b48a"
+ },
+ "outfit": {
+  "color": "#e8dccb",
+  "cardigan": "#8fa58a",
+  "collar": "round",
+  "collar_color": "#e8dccb",
+  "bottom": "#7a7f88",
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#8fa58a",
+ "sole": "#e8dccb",
+ "walk": {
+  "stride": 0.32,
+  "swagger": 0.9,
+  "bob": 0.05,
+  "lean": 0.03
+ },
+ "expression": {
+  "eyes": "open",
+  "brows": "neutral",
+  "mouth": "smile"
+ }
+}

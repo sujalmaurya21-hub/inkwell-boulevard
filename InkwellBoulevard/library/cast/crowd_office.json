@@ -1,0 +1,69 @@
+{
+ "id": "crowd_office",
+ "name": "Glen Memo",
+ "group": "crowd",
+ "role": "office worker",
+ "personality": "On a call that should have been an email.",
+ "signature": {
+  "prop": "newspaper",
+  "desc": "a folded newspaper; a lanyard"
+ },
+ "tags": [
+  "crowd",
+  "office",
+  "man",
+  "30s",
+  "shirt and tie",
+  "lanyard",
+  "slick hair"
+ ],
+ "body": {
+  "w": 0.27,
+  "h": 0.44,
+  "d": 0.22,
+  "top": 0.96,
+  "bottom": 1.0,
+  "leg": 0.47
+ },
+ "skin": "#f3dccb",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.09,
+  "brow_len": 0.25,
+  "mouth_w": 1.0,
+  "decals": []
+ },
+ "hair": {
+  "map": "slick",
+  "color": "#6a4a32"
+ },
+ "outfit": {
+  "color": "#b8c8dc",
+  "collar": "shirt",
+  "collar_color": "#b8c8dc",
+  "tie": "#7a5a6a",
+  "bottom": "#5a6270",
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#3a3540",
+ "sole": "#3a3540",
+ "parts": {
+  "items": [
+   {
+    "kind": "lanyard",
+    "color": "#3d6fa8"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.38,
+  "swagger": 0.5,
+  "bob": 0.04,
+  "lean": 0.04
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "flat",
+  "mouth": "neutral"
+ }
+}

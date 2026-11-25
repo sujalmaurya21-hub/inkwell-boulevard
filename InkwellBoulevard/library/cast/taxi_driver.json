@@ -1,0 +1,76 @@
+{
+ "id": "taxi_driver",
+ "name": "Lenny Meter",
+ "group": "city",
+ "role": "taxi driver",
+ "personality": "Knows a shortcut that is longer.",
+ "signature": {
+  "prop": "coffee_cup",
+  "desc": "a paper coffee cup; a toothpick"
+ },
+ "tags": [
+  "city",
+  "taxi",
+  "man",
+  "50s",
+  "bald with a fringe",
+  "round belly",
+  "coffee"
+ ],
+ "body": {
+  "w": 0.36,
+  "h": 0.42,
+  "d": 0.27,
+  "top": 0.88,
+  "bottom": 1.2,
+  "leg": 0.42
+ },
+ "skin": "#f3dccb",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.12,
+  "brow_len": 0.25,
+  "mouth_w": 1.2,
+  "decals": [
+   "stubble"
+  ],
+  "beard_color": "#3a2a22"
+ },
+ "hair": {
+  "map": "fringe",
+  "color": "#8a7a6a"
+ },
+ "outfit": {
+  "color": "#e9d9b8",
+  "collar": "polo",
+  "collar_color": "#e9d9b8",
+  "cardigan": "#8a5a3c",
+  "bottom": "#5a4a3a",
+  "fabric": "rough_linen"
+ },
+ "shoes": "#3a2a22",
+ "sole": "#1e1610",
+ "parts": {
+  "items": [
+   {
+    "kind": "toothpick"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.32,
+  "swagger": 1.1,
+  "bob": 0.04,
+  "lean": 0.04
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "raised",
+  "mouth": "smirk"
+ },
+ "hat": {
+  "style": "flat_cap",
+  "color": "#6b5a48",
+  "band": "#6b5a48"
+ }
+}

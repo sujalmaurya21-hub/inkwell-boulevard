@@ -1,0 +1,20 @@
+{
+ "id": "clerk",
+ "name": "The Clerk",
+ "role": "store clerk",
+ "personality": "Sweats first, asks questions later.",
+ "group": "core",
+ "tags": [
+  "man",
+  "40s",
+  "round glasses",
+  "name tag",
+  "blue polo"
+ ],
+ "expression": {
+  "eyes": "wide",
+  "brows": "sad",
+  "mouth": "neutral"
+ },
+ "built_from": "engine/char.py CAST['clerk'] (the core cast of the Short 07 example)"
+}

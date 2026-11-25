@@ -1,0 +1,73 @@
+{
+ "id": "swamp_hermit",
+ "name": "Mae Wiggins",
+ "group": "swamp_marina",
+ "role": "bait shop owner",
+ "personality": "Runs the bait shop; knows everyone's business.",
+ "signature": {
+  "prop": "bait_bucket",
+  "desc": "a yellow bait bucket"
+ },
+ "tags": [
+  "swamp",
+  "bait shop",
+  "woman",
+  "70s",
+  "yellow rain jacket",
+  "bucket hat",
+  "grey bun"
+ ],
+ "body": {
+  "w": 0.33,
+  "h": 0.4,
+  "d": 0.27,
+  "top": 0.8,
+  "bottom": 1.15,
+  "leg": 0.38
+ },
+ "skin": "#8e6450",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.1,
+  "brow_len": 0.25,
+  "mouth_w": 1.1,
+  "decals": [
+   "wrinkles"
+  ]
+ },
+ "hair": {
+  "shape": "bun",
+  "map": "short",
+  "color": "#d8d2c8",
+  "cap_shell": true
+ },
+ "outfit": {
+  "color": "#ffd05a",
+  "zip": true,
+  "collar": "shirt",
+  "collar_color": "#e0b43a",
+  "bottom": "#5a6b7a",
+  "fabric": "rough_linen"
+ },
+ "shoes": "#5a4030",
+ "sole": "#2a1d17",
+ "parts": {
+  "items": []
+ },
+ "walk": {
+  "stride": 0.28,
+  "swagger": 0.5,
+  "bob": 0.04,
+  "lean": 0.14
+ },
+ "expression": {
+  "eyes": "happy",
+  "brows": "raised",
+  "mouth": "talk_E"
+ },
+ "hat": {
+  "style": "fishing",
+  "color": "#7c7a52",
+  "band": "#5a5838"
+ }
+}

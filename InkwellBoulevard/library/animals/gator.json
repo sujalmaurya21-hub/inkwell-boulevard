@@ -1,0 +1,15 @@
+{
+ "id": "gator",
+ "kind": "gator",
+ "name": "Big Earl",
+ "group": "animals",
+ "personality": "Lazy until there are snacks.",
+ "color": "#5f8a4a",
+ "belly": "#d9d0a0",
+ "tags": [
+  "swamp",
+  "alligator",
+  "long",
+  "low"
+ ]
+}

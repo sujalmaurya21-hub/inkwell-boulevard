@@ -1,0 +1,78 @@
+{
+ "id": "waitress",
+ "name": "Dot Hart",
+ "group": "city",
+ "role": "waitress",
+ "personality": "Chirpy; calls everyone sugar; refills before you ask.",
+ "signature": {
+  "prop": "coffee_pot",
+  "desc": "a glass coffee pot, always half full"
+ },
+ "tags": [
+  "city",
+  "diner",
+  "woman",
+  "30s",
+  "beehive",
+  "dress"
+ ],
+ "body": {
+  "w": 0.29,
+  "h": 0.43,
+  "d": 0.23,
+  "top": 0.95,
+  "bottom": 1.02,
+  "leg": 0.46
+ },
+ "skin": "#8e6450",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.075,
+  "brow_len": 0.24,
+  "mouth_w": 1.2,
+  "decals": [
+   "beauty_mark"
+  ]
+ },
+ "hair": {
+  "shape": "beehive",
+  "map": "short",
+  "color": "#24160f",
+  "accent": "#ff8fa3",
+  "cap_shell": false
+ },
+ "outfit": {
+  "color": "#c3b1ee",
+  "collar": "round",
+  "collar_color": "#fbf8f1",
+  "apron": "#fbf8f1",
+  "apron_top": 0.05,
+  "placket": false,
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#ffffff",
+ "sole": "#ff8fa3",
+ "flags": [
+  "name_tag"
+ ],
+ "parts": {
+  "items": [
+   {
+    "kind": "hoops",
+    "color": "#f0c14a",
+    "r": 0.12
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.4,
+  "swagger": 1.4,
+  "bob": 0.1,
+  "lean": 0.02
+ },
+ "expression": {
+  "eyes": "open",
+  "brows": "raised",
+  "mouth": "smile"
+ }
+}

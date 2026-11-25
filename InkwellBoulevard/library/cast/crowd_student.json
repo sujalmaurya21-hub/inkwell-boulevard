@@ -1,0 +1,74 @@
+{
+ "id": "crowd_student",
+ "name": "Priya Notes",
+ "group": "crowd",
+ "role": "student",
+ "personality": "Always late, always holding coffee.",
+ "signature": {
+  "prop": "iced_coffee",
+  "desc": "an iced coffee; a big backpack"
+ },
+ "tags": [
+  "crowd",
+  "student",
+  "woman",
+  "19",
+  "two small buns",
+  "hoodie",
+  "red square glasses",
+  "backpack"
+ ],
+ "body": {
+  "w": 0.26,
+  "h": 0.41,
+  "d": 0.21,
+  "top": 0.96,
+  "bottom": 1.0,
+  "leg": 0.46
+ },
+ "skin": "#e2bea2",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.09,
+  "brow_len": 0.25,
+  "mouth_w": 1.1,
+  "decals": []
+ },
+ "hair": {
+  "shape": "space_buns",
+  "map": "short",
+  "color": "#6a3a22"
+ },
+ "outfit": {
+  "color": "#9db0a0",
+  "hoodie": true,
+  "bottom": "#4d5a7a",
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#e3e6ea",
+ "sole": "#9db0a0",
+ "flags": [],
+ "parts": {
+  "items": [
+   {
+    "kind": "backpack",
+    "color": "#c98d5a"
+   },
+   {
+    "kind": "glasses_square",
+    "color": "#c23441"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.4,
+  "swagger": 0.8,
+  "bob": 0.08,
+  "lean": 0.05
+ },
+ "expression": {
+  "eyes": "open",
+  "brows": "raised",
+  "mouth": "talk_O"
+ }
+}

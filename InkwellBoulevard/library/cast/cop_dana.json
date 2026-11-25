@@ -1,0 +1,76 @@
+{
+ "id": "cop_dana",
+ "name": "Officer Dana Steele",
+ "group": "law",
+ "role": "cop (generic uniform)",
+ "personality": "No-nonsense; one raised eyebrow does the talking.",
+ "signature": {
+  "prop": "walkie",
+  "desc": "a radio; mirrored aviators"
+ },
+ "tags": [
+  "law",
+  "police",
+  "woman",
+  "40s",
+  "braid",
+  "navy uniform",
+  "aviators"
+ ],
+ "body": {
+  "w": 0.28,
+  "h": 0.43,
+  "d": 0.22,
+  "top": 1.02,
+  "bottom": 0.98,
+  "leg": 0.46
+ },
+ "skin": "#6f4a3a",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.11,
+  "brow_len": 0.25,
+  "mouth_w": 1.1,
+  "decals": []
+ },
+ "hair": {
+  "shape": "braid",
+  "map": "short",
+  "color": "#4a2c1c"
+ },
+ "outfit": {
+  "color": "#344372",
+  "collar": "shirt",
+  "collar_color": "#344372",
+  "placket": true,
+  "pockets": true,
+  "bottom": "#26304f",
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#16141c",
+ "sole": "#16141c",
+ "flags": [
+  "belt",
+  "radio"
+ ],
+ "parts": {
+  "items": [
+   {
+    "kind": "aviators",
+    "color": "#8fb0d8",
+    "frame": "#c9ccd3"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.4,
+  "swagger": 1.0,
+  "bob": 0.05,
+  "lean": 0.0
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "cocky",
+  "mouth": "neutral"
+ }
+}

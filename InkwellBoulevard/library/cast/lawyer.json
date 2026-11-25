@@ -1,0 +1,78 @@
+{
+ "id": "lawyer",
+ "name": "Vivian Cross",
+ "group": "law",
+ "role": "lawyer",
+ "personality": "Smooth; bills by the sentence.",
+ "signature": {
+  "prop": "briefcase",
+  "desc": "a leather briefcase"
+ },
+ "tags": [
+  "law",
+  "lawyer",
+  "woman",
+  "40s",
+  "pantsuit",
+  "bob",
+  "glasses"
+ ],
+ "body": {
+  "w": 0.27,
+  "h": 0.44,
+  "d": 0.21,
+  "top": 1.0,
+  "bottom": 0.96,
+  "leg": 0.47
+ },
+ "skin": "#8e6450",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.09,
+  "brow_len": 0.25,
+  "mouth_w": 1.1,
+  "decals": []
+ },
+ "hair": {
+  "shape": "bob",
+  "map": "short",
+  "color": "#4a2c1c"
+ },
+ "outfit": {
+  "color": "#2f6f73",
+  "inner": "#fbf8f1",
+  "lapels": "#275e62",
+  "bottom": "#2f6f73",
+  "fabric": "rough_linen",
+  "fabric_scale": 0.14
+ },
+ "shoes": "#16141c",
+ "sole": "#7a2f3a",
+ "wrist": {
+  "L": [
+   "watch"
+  ]
+ },
+ "parts": {
+  "items": [
+   {
+    "kind": "glasses_square",
+    "color": "#2a2530"
+   },
+   {
+    "kind": "earrings_stud"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.4,
+  "swagger": 1.3,
+  "bob": 0.05,
+  "lean": 0.0
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "cocky",
+  "mouth": "smirk"
+ }
+}

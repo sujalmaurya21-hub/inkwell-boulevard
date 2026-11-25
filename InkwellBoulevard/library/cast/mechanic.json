@@ -1,0 +1,65 @@
+{
+ "id": "mechanic",
+ "name": "Gus Ortiga",
+ "group": "street",
+ "role": "mechanic",
+ "personality": "Fixes it, then tells you why it was your fault.",
+ "signature": {
+  "prop": "wrench",
+  "desc": "a giant red-handled wrench"
+ },
+ "tags": [
+  "street",
+  "garage",
+  "man",
+  "40s",
+  "overalls",
+  "bandana"
+ ],
+ "body": {
+  "w": 0.34,
+  "h": 0.44,
+  "d": 0.27,
+  "top": 0.95,
+  "bottom": 1.05,
+  "leg": 0.43
+ },
+ "skin": "#b38a6c",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.12,
+  "brow_len": 0.25,
+  "mouth_w": 1.25,
+  "decals": [],
+  "beard_color": "#2a1a14"
+ },
+ "hair": {
+  "map": "short",
+  "color": "#4a2c1c"
+ },
+ "outfit": {
+  "color": "#a8aeb6",
+  "bib": "#ff8a3d",
+  "grease": true,
+  "fabric": "denim_fabric",
+  "fabric_scale": 0.12
+ },
+ "shoes": "#3a2a22",
+ "sole": "#1e1610",
+ "hat": {
+  "style": "bandana",
+  "color": "#26304f",
+  "band": "#26304f"
+ },
+ "walk": {
+  "stride": 0.36,
+  "swagger": 1.0,
+  "bob": 0.05,
+  "lean": 0.06
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "flat",
+  "mouth": "smirk"
+ }
+}

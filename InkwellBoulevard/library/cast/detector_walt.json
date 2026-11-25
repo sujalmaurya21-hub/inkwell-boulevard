@@ -1,0 +1,81 @@
+{
+ "id": "detector_walt",
+ "name": "Old Walt",
+ "group": "beach_gym",
+ "role": "old man with a metal detector",
+ "personality": "Sure the treasure is right here. Every time.",
+ "signature": {
+  "prop": "metal_detector",
+  "desc": "a metal detector, swept low; headphones round the neck"
+ },
+ "tags": [
+  "beach",
+  "old",
+  "man",
+  "70s",
+  "thin",
+  "hat",
+  "beard"
+ ],
+ "body": {
+  "w": 0.21,
+  "h": 0.44,
+  "d": 0.19,
+  "top": 0.95,
+  "bottom": 0.9,
+  "leg": 0.5
+ },
+ "skin": "#f3dccb",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.1,
+  "brow_len": 0.26,
+  "mouth_w": 1.1,
+  "decals": [
+   "beard_white",
+   "wrinkles"
+  ]
+ },
+ "hair": {
+  "map": "fringe",
+  "color": "#e9e5dc"
+ },
+ "outfit": {
+  "color": "#9cc7e4",
+  "collar": "camp",
+  "collar_color": "#86b6d8",
+  "placket": true,
+  "pockets": true,
+  "bottom": "#7c7a52",
+  "cargo": true,
+  "fabric": "rough_linen",
+  "fabric_scale": 0.14
+ },
+ "shoes": "#8a6a4a",
+ "sole": "#3a2c22",
+ "hat": {
+  "style": "fishing",
+  "color": "#e3d8bb",
+  "band": "#6d6a4a"
+ },
+ "parts": {
+  "items": [
+   {
+    "kind": "headphones_neck",
+    "color": "#2a2a30",
+    "cushion": "#ff7a5c"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.3,
+  "swagger": 0.4,
+  "bob": 0.05,
+  "lean": 0.14
+ },
+ "expression": {
+  "eyes": "squint",
+  "brows": "raised",
+  "mouth": "smile"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "id": "nova",
+ "name": "Nova",
+ "role": "the partner",
+ "personality": "Sweet until you leave her on read.",
+ "group": "core",
+ "tags": [
+  "woman",
+  "20s",
+  "curls",
+  "pink cap",
+  "pink jacket",
+  "bangles"
+ ],
+ "expression": {
+  "eyes": "happy",
+  "brows": "raised",
+  "mouth": "grin"
+ },
+ "built_from": "engine/char.py CAST['nova'] (the core cast of the Short 07 example)"
+}

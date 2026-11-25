@@ -1,0 +1,68 @@
+{
+ "id": "street_racer",
+ "name": "Kira Volt",
+ "group": "street",
+ "role": "street racer",
+ "personality": "Talks in lap times.",
+ "signature": {
+  "prop": "helmet_held",
+  "desc": "an orange racing helmet under the arm"
+ },
+ "tags": [
+  "street",
+  "racer",
+  "woman",
+  "20s",
+  "spiky hair",
+  "cropped jacket"
+ ],
+ "body": {
+  "w": 0.25,
+  "h": 0.42,
+  "d": 0.2,
+  "top": 1.0,
+  "bottom": 0.95,
+  "leg": 0.49
+ },
+ "skin": "#c9a07f",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.09,
+  "brow_len": 0.25,
+  "mouth_w": 1.15,
+  "decals": []
+ },
+ "hair": {
+  "shape": "spiky",
+  "map": "short",
+  "color": "#2fb8a6"
+ },
+ "outfit": {
+  "color": "#ff7a3a",
+  "zip": true,
+  "panels": "#2a2530",
+  "collar": "shirt",
+  "collar_color": "#ff7a3a",
+  "bottom": "#2a2530",
+  "bottom_z": -0.5,
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#fbf6ee",
+ "sole": "#ff7a3a",
+ "wrist": {
+  "R": [
+   "band"
+  ]
+ },
+ "walk": {
+  "stride": 0.44,
+  "swagger": 1.4,
+  "bob": 0.08,
+  "lean": 0.05
+ },
+ "expression": {
+  "eyes": "open",
+  "brows": "cocky",
+  "mouth": "grin"
+ }
+}

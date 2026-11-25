@@ -1,0 +1,75 @@
+{
+ "id": "party_host",
+ "name": "Tasha Fizz",
+ "group": "rich_party",
+ "role": "party host",
+ "personality": "Life of the party, owner of the playlist.",
+ "signature": {
+  "prop": "party_popper",
+  "desc": "a party popper; sequins"
+ },
+ "tags": [
+  "rich",
+  "party",
+  "woman",
+  "30s",
+  "sequin dress",
+  "curly bob",
+  "hoops"
+ ],
+ "body": {
+  "w": 0.27,
+  "h": 0.43,
+  "d": 0.21,
+  "top": 1.0,
+  "bottom": 1.02,
+  "leg": 0.48
+ },
+ "skin": "#6f4a3a",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.08,
+  "brow_len": 0.25,
+  "mouth_w": 1.3,
+  "decals": [
+   "beauty_mark"
+  ]
+ },
+ "hair": {
+  "shape": "curly_bob",
+  "map": "short",
+  "color": "#4a2c1c"
+ },
+ "outfit": {
+  "color": "#ff7a5c",
+  "print": "sequins",
+  "print_a": "#f0c14a",
+  "print_b": "#fff1c4",
+  "print_scale": 3.0,
+  "collar": "round",
+  "collar_color": "#f0c14a",
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#f0c14a",
+ "sole": "#ff7a5c",
+ "parts": {
+  "items": [
+   {
+    "kind": "hoops",
+    "color": "#f0c14a",
+    "r": 0.16
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.42,
+  "swagger": 2.0,
+  "bob": 0.1,
+  "lean": -0.03
+ },
+ "expression": {
+  "eyes": "happy",
+  "brows": "raised",
+  "mouth": "grin"
+ }
+}

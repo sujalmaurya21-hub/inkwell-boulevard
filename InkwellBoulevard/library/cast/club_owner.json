@@ -1,0 +1,76 @@
+{
+ "id": "club_owner",
+ "name": "Rico Velour",
+ "group": "rich_party",
+ "role": "club owner",
+ "personality": "Silky; always the last to leave.",
+ "signature": {
+  "prop": "champagne_bottle",
+  "desc": "a champagne bottle"
+ },
+ "tags": [
+  "rich",
+  "club",
+  "man",
+  "40s",
+  "maroon blazer",
+  "top knot",
+  "tall"
+ ],
+ "body": {
+  "w": 0.27,
+  "h": 0.47,
+  "d": 0.22,
+  "top": 1.04,
+  "bottom": 0.92,
+  "leg": 0.5
+ },
+ "skin": "#e2bea2",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.1,
+  "brow_len": 0.25,
+  "mouth_w": 1.2,
+  "decals": []
+ },
+ "hair": {
+  "shape": "top_bun",
+  "map": "slick",
+  "color": "#4a2c1c",
+  "cap_shell": false,
+  "size": 1.15
+ },
+ "outfit": {
+  "color": "#7a2338",
+  "inner": "#3f6f7a",
+  "lapels": "#5c1a2a",
+  "pocket_square": "#ff8fa3",
+  "bottom": "#4a4458",
+  "fabric": "rough_linen"
+ },
+ "shoes": "#4a4458",
+ "sole": "#7a2338",
+ "wrist": {
+  "R": [
+   "watch"
+  ]
+ },
+ "parts": {
+  "items": [
+   {
+    "kind": "earrings_stud"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.4,
+  "swagger": 1.8,
+  "bob": 0.04,
+  "lean": -0.06
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "cocky",
+  "mouth": "smirk"
+ }
+}

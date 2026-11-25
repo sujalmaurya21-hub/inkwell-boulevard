@@ -1,0 +1,17 @@
+{
+ "id": "extra1",
+ "name": "Extra 1",
+ "role": "background extra",
+ "personality": "Fills a crowd, a queue or a beach towel.",
+ "group": "extra",
+ "tags": [
+  "pink shirt",
+  "blond hair"
+ ],
+ "expression": {
+  "eyes": "open",
+  "brows": "neutral",
+  "mouth": "smile"
+ },
+ "built_from": "engine/char.py CAST['extra1'] (the core cast of the Short 07 example)"
+}

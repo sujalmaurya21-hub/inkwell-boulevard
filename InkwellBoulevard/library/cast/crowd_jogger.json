@@ -1,0 +1,77 @@
+{
+ "id": "crowd_jogger",
+ "name": "Lane Stride",
+ "group": "crowd",
+ "role": "jogger",
+ "personality": "Jogs in place at every red light.",
+ "signature": {
+  "prop": "water_bottle",
+  "desc": "a squeeze water bottle; earbuds"
+ },
+ "tags": [
+  "crowd",
+  "jogger",
+  "man",
+  "30s",
+  "tall thin",
+  "tank top",
+  "running shorts"
+ ],
+ "body": {
+  "w": 0.22,
+  "h": 0.44,
+  "d": 0.18,
+  "top": 1.0,
+  "bottom": 0.9,
+  "leg": 0.52
+ },
+ "skin": "#6f4a3a",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.09,
+  "brow_len": 0.25,
+  "mouth_w": 1.1,
+  "decals": []
+ },
+ "hair": {
+  "map": "crop",
+  "color": "#4a2c1c"
+ },
+ "outfit": {
+  "color": "#8fa9b8",
+  "tank": true,
+  "side_stripe": "#fbf8f1",
+  "bottom": "#5a6470",
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#e3e6ea",
+ "sole": "#ff8a3d",
+ "wrist": {
+  "L": [
+   "band"
+  ]
+ },
+ "parts": {
+  "items": [
+   {
+    "kind": "earpiece"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.46,
+  "swagger": 0.6,
+  "bob": 0.12,
+  "lean": 0.08
+ },
+ "expression": {
+  "eyes": "open",
+  "brows": "raised",
+  "mouth": "smile"
+ },
+ "hat": {
+  "style": "visor",
+  "color": "#3fb7a8",
+  "band": "#3fb7a8"
+ }
+}

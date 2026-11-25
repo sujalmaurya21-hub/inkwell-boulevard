@@ -1,0 +1,70 @@
+{
+ "id": "surfer",
+ "name": "Kai Drift",
+ "group": "beach_gym",
+ "role": "surfer",
+ "personality": "The waves will tell him.",
+ "signature": {
+  "prop": "surfboard",
+  "desc": "a yellow surfboard with a pink stripe"
+ },
+ "tags": [
+  "beach",
+  "surfer",
+  "man",
+  "20s",
+  "board shorts",
+  "shell necklace",
+  "wild sun-bleached hair"
+ ],
+ "body": {
+  "w": 0.26,
+  "h": 0.43,
+  "d": 0.21,
+  "top": 1.0,
+  "bottom": 0.95,
+  "leg": 0.48
+ },
+ "skin": "#e2bea2",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.09,
+  "brow_len": 0.25,
+  "mouth_w": 1.2,
+  "decals": [
+   "freckles"
+  ]
+ },
+ "hair": {
+  "shape": "wild",
+  "color": "#e8c46a"
+ },
+ "outfit": {
+  "color": "#5ec8c0",
+  "tank": true,
+  "bottom": "#ff6f91",
+  "bottom_z": -0.5,
+  "print": null,
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#ffd05a",
+ "sole": "#5ec8c0",
+ "parts": {
+  "items": [
+   {
+    "kind": "shell_necklace"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.4,
+  "swagger": 1.4,
+  "bob": 0.1,
+  "lean": -0.04
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "raised",
+  "mouth": "smile"
+ }
+}

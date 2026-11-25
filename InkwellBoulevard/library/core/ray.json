@@ -1,0 +1,21 @@
+{
+ "id": "ray",
+ "name": "Ray",
+ "role": "the lead",
+ "personality": "Charming, a little lazy, always one bad idea from trouble.",
+ "group": "core",
+ "tags": [
+  "man",
+  "20s",
+  "backwards cap",
+  "thin mustache",
+  "mint shirt",
+  "gold chain"
+ ],
+ "expression": {
+  "eyes": "open",
+  "brows": "cocky",
+  "mouth": "smirk"
+ },
+ "built_from": "engine/char.py CAST['ray'] (the core cast of the Short 07 example)"
+}

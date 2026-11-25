@@ -1,0 +1,73 @@
+{
+ "id": "realtor",
+ "name": "Tammy Deed",
+ "group": "rich_party",
+ "role": "real estate agent",
+ "personality": "Her smile never turns off.",
+ "signature": {
+  "prop": "for_sale_sign",
+  "desc": "a 'SOLD-ISH!' sign on a stake"
+ },
+ "tags": [
+  "rich",
+  "realtor",
+  "woman",
+  "40s",
+  "red blazer",
+  "long blonde hair"
+ ],
+ "body": {
+  "w": 0.27,
+  "h": 0.43,
+  "d": 0.21,
+  "top": 1.0,
+  "bottom": 0.98,
+  "leg": 0.46
+ },
+ "skin": "#8e6450",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.08,
+  "brow_len": 0.25,
+  "mouth_w": 1.35,
+  "decals": []
+ },
+ "hair": {
+  "shape": "long",
+  "map": "short",
+  "color": "#e0b46a",
+  "cap_shell": true
+ },
+ "outfit": {
+  "color": "#e2424f",
+  "inner": "#fbf8f1",
+  "lapels": "#c23441",
+  "bottom": "#2a2530",
+  "fabric": "rough_linen"
+ },
+ "shoes": "#2a2530",
+ "sole": "#e2424f",
+ "wrist": {
+  "R": [
+   "bangle_gold"
+  ]
+ },
+ "parts": {
+  "items": [
+   {
+    "kind": "earrings_stud"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.4,
+  "swagger": 1.4,
+  "bob": 0.06,
+  "lean": 0.0
+ },
+ "expression": {
+  "eyes": "happy",
+  "brows": "raised",
+  "mouth": "grin"
+ }
+}

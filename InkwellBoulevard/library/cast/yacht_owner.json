@@ -1,0 +1,80 @@
+{
+ "id": "yacht_owner",
+ "name": "Preston Vail",
+ "group": "swamp_marina",
+ "role": "yacht owner",
+ "personality": "Smug; calls the boat 'she'.",
+ "signature": {
+  "prop": "champagne_flute",
+  "desc": "a champagne flute; a sweater tied on the shoulders"
+ },
+ "tags": [
+  "marina",
+  "rich",
+  "man",
+  "50s",
+  "salmon polo",
+  "sweater on shoulders",
+  "silver hair"
+ ],
+ "body": {
+  "w": 0.27,
+  "h": 0.46,
+  "d": 0.22,
+  "top": 1.0,
+  "bottom": 0.95,
+  "leg": 0.5
+ },
+ "skin": "#8e6450",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.09,
+  "brow_len": 0.25,
+  "mouth_w": 1.15,
+  "decals": []
+ },
+ "hair": {
+  "map": "slick",
+  "color": "#d8d2c8"
+ },
+ "outfit": {
+  "color": "#ff9b6a",
+  "collar": "polo",
+  "collar_color": "#fbf8f1",
+  "placket": true,
+  "bottom": "#fbf8f1",
+  "fabric": "waffle_pique_cotton"
+ },
+ "shoes": "#fbf8f1",
+ "sole": "#26304f",
+ "parts": {
+  "items": [
+   {
+    "kind": "tied_sleeves",
+    "color": "#a9c6e8",
+    "at": "shoulders"
+   },
+   {
+    "kind": "sunglasses_up"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.38,
+  "swagger": 1.6,
+  "bob": 0.04,
+  "lean": -0.06
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "cocky",
+  "mouth": "smirk"
+ },
+ "hat": {
+  "style": "straw",
+  "color": "#f3e3b8",
+  "band": "#26304f",
+  "size": 0.72,
+  "lift": 0.08
+ }
+}

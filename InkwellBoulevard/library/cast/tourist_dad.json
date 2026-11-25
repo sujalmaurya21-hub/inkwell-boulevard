@@ -1,0 +1,77 @@
+{
+ "id": "tourist_dad",
+ "name": "Gary Pruitt",
+ "group": "beach_gym",
+ "role": "tourist (dad)",
+ "personality": "Over-prepared; reads the map upside down.",
+ "signature": {
+  "prop": "map",
+  "desc": "a folded map; a camera round the neck"
+ },
+ "tags": [
+  "beach",
+  "tourist",
+  "man",
+  "50s",
+  "neck-flap cap",
+  "camera",
+  "map",
+  "big belly"
+ ],
+ "body": {
+  "w": 0.38,
+  "h": 0.44,
+  "d": 0.31,
+  "top": 0.82,
+  "bottom": 1.18,
+  "leg": 0.4
+ },
+ "skin": "#b38a6c",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.1,
+  "brow_len": 0.25,
+  "mouth_w": 1.2,
+  "decals": [
+   "blush"
+  ]
+ },
+ "hair": {
+  "map": "fringe",
+  "color": "#a8845a"
+ },
+ "outfit": {
+  "color": "#a9d4f0",
+  "collar": "polo",
+  "collar_color": "#a9d4f0",
+  "placket": true,
+  "bottom": "#e3d6ba",
+  "cargo": true,
+  "fabric": "waffle_pique_cotton"
+ },
+ "shoes": "#8a6a4a",
+ "sole": "#fbf6ee",
+ "hat": {
+  "style": "legionnaire",
+  "color": "#fbf8f1",
+  "band": "#3d6fa8"
+ },
+ "parts": {
+  "items": [
+   {
+    "kind": "camera_neck"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.32,
+  "swagger": 0.7,
+  "bob": 0.05,
+  "lean": 0.06
+ },
+ "expression": {
+  "eyes": "open",
+  "brows": "raised",
+  "mouth": "smile"
+ }
+}

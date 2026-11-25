@@ -1,0 +1,81 @@
+{
+ "id": "swamp_sheriff",
+ "name": "Sheriff Boone",
+ "group": "law",
+ "role": "swamp sheriff",
+ "personality": "Slow drawl, slower driving, sees everything from under the hat.",
+ "signature": {
+  "prop": "campaign_hat",
+  "desc": "a wide campaign hat with a pinched peak; a toothpick"
+ },
+ "tags": [
+  "law",
+  "uniform",
+  "hat",
+  "man",
+  "50s",
+  "heavy",
+  "mustache"
+ ],
+ "body": {
+  "w": 0.44,
+  "h": 0.52,
+  "d": 0.36,
+  "top": 0.74,
+  "bottom": 1.3,
+  "leg": 0.42
+ },
+ "skin": "#e2bea2",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.13,
+  "brow_len": 0.28,
+  "mouth_w": 1.3,
+  "decals": [
+   "mustache_wide"
+  ],
+  "beard_color": "#4a3424"
+ },
+ "hair": {
+  "map": "short",
+  "color": "#4a3424"
+ },
+ "outfit": {
+  "color": "#c9a86a",
+  "collar": "shirt",
+  "collar_color": "#c9a86a",
+  "placket": true,
+  "pockets": true,
+  "bottom": "#4f3e2a",
+  "bottom_z": -0.66,
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#3a2a1c",
+ "sole": "#1e1610",
+ "flags": [
+  "belt"
+ ],
+ "hat": {
+  "style": "campaign",
+  "color": "#8a6a42",
+  "band": "#3a2a1c"
+ },
+ "walk": {
+  "stride": 0.32,
+  "swagger": 1.2,
+  "bob": 0.05,
+  "lean": -0.06
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "flat",
+  "mouth": "neutral"
+ },
+ "parts": {
+  "items": [
+   {
+    "kind": "toothpick"
+   }
+  ]
+ }
+}

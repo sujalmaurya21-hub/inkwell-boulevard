@@ -1,0 +1,78 @@
+{
+ "id": "fishing_guide",
+ "name": "Wade Cast",
+ "group": "swamp_marina",
+ "role": "fishing guide",
+ "personality": "Never stops talking.",
+ "signature": {
+  "prop": "tackle_box",
+  "desc": "a green tackle box"
+ },
+ "tags": [
+  "marina",
+  "guide",
+  "woman",
+  "30s",
+  "khaki shirt",
+  "teal cap",
+  "braid"
+ ],
+ "body": {
+  "w": 0.27,
+  "h": 0.43,
+  "d": 0.21,
+  "top": 1.0,
+  "bottom": 0.98,
+  "leg": 0.46
+ },
+ "skin": "#c9a07f",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.09,
+  "brow_len": 0.25,
+  "mouth_w": 1.2,
+  "decals": [
+   "freckles"
+  ]
+ },
+ "hair": {
+  "shape": "braid",
+  "map": "short",
+  "color": "#5a3a22"
+ },
+ "outfit": {
+  "color": "#d8c79a",
+  "collar": "camp",
+  "collar_color": "#c4b283",
+  "placket": true,
+  "pockets": true,
+  "bottom": "#5a6b4a",
+  "cargo": true,
+  "fabric": "rough_linen"
+ },
+ "shoes": "#6b4a32",
+ "sole": "#2a1d17",
+ "hat": {
+  "style": "cap",
+  "color": "#3fb7a8",
+  "brim": "#2a7a70"
+ },
+ "parts": {
+  "items": [
+   {
+    "kind": "sunglasses_up"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.4,
+  "swagger": 1.1,
+  "bob": 0.08,
+  "lean": 0.02
+ },
+ "expression": {
+  "eyes": "open",
+  "brows": "raised",
+  "mouth": "talk_E"
+ }
+}

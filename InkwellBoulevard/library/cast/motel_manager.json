@@ -1,0 +1,75 @@
+{
+ "id": "motel_manager",
+ "name": "Mrs. Faye",
+ "group": "city",
+ "role": "motel manager",
+ "personality": "Nosy; sees everything from the office window.",
+ "signature": {
+  "prop": "keys_ring",
+  "desc": "a ring of room keys; hair curlers"
+ },
+ "tags": [
+  "city",
+  "motel",
+  "woman",
+  "60s",
+  "curlers",
+  "housecoat",
+  "glasses"
+ ],
+ "body": {
+  "w": 0.32,
+  "h": 0.42,
+  "d": 0.26,
+  "top": 0.86,
+  "bottom": 1.12,
+  "leg": 0.4
+ },
+ "skin": "#f3dccb",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.08,
+  "brow_len": 0.25,
+  "mouth_w": 1.1,
+  "decals": [
+   "wrinkles"
+  ]
+ },
+ "hair": {
+  "shape": "curlers",
+  "map": "short",
+  "color": "#c9c4bd",
+  "accent": "#ff8fa3"
+ },
+ "outfit": {
+  "color": "#8fd3c7",
+  "print": "floral",
+  "print_a": "#fbf6ee",
+  "print_b": "#ff8fa3",
+  "print_scale": 3.0,
+  "collar": "round",
+  "collar_color": "#fbf6ee",
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#ff8fa3",
+ "sole": "#fbf6ee",
+ "parts": {
+  "items": [
+   {
+    "kind": "glasses_square",
+    "color": "#7a2f3a"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.3,
+  "swagger": 0.8,
+  "bob": 0.05,
+  "lean": 0.06
+ },
+ "expression": {
+  "eyes": "squint",
+  "brows": "raised",
+  "mouth": "frown"
+ }
+}

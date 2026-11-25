@@ -1,0 +1,68 @@
+{
+ "id": "sneaker_reseller",
+ "name": "Jojo Box",
+ "group": "street",
+ "role": "sneaker reseller",
+ "personality": "Never wears the shoes he sells.",
+ "signature": {
+  "prop": "shoe_boxes",
+  "desc": "a stack of three shoe boxes"
+ },
+ "tags": [
+  "street",
+  "reseller",
+  "man",
+  "teen",
+  "hoodie",
+  "beanie"
+ ],
+ "body": {
+  "w": 0.33,
+  "h": 0.41,
+  "d": 0.26,
+  "top": 1.0,
+  "bottom": 1.05,
+  "leg": 0.42
+ },
+ "skin": "#f3dccb",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.09,
+  "brow_len": 0.25,
+  "mouth_w": 1.2,
+  "decals": [
+   "freckles"
+  ]
+ },
+ "hair": {
+  "map": "short",
+  "color": "#3a2418"
+ },
+ "outfit": {
+  "color": "#ff9b6a",
+  "hoodie": true,
+  "collar": "round",
+  "collar_color": "#ff9b6a",
+  "bottom": "#3d6fa8",
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#fbf8f1",
+ "sole": "#ff9b6a",
+ "hat": {
+  "style": "beanie",
+  "color": "#24222a",
+  "band": "#24222a",
+  "pom": false
+ },
+ "walk": {
+  "stride": 0.4,
+  "swagger": 1.6,
+  "bob": 0.1,
+  "lean": 0.0
+ },
+ "expression": {
+  "eyes": "open",
+  "brows": "raised",
+  "mouth": "grin"
+ }
+}

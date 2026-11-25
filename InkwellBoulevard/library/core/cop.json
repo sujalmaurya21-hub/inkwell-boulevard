@@ -1,0 +1,21 @@
+{
+ "id": "cop",
+ "name": "The Cop",
+ "role": "patrol officer",
+ "personality": "Big mustache, bigger patience (generic uniform, no insignia).",
+ "group": "core",
+ "tags": [
+  "man",
+  "40s",
+  "patrol cap",
+  "big mustache",
+  "navy uniform",
+  "radio"
+ ],
+ "expression": {
+  "eyes": "squint",
+  "brows": "neutral",
+  "mouth": "neutral"
+ },
+ "built_from": "engine/char.py CAST['cop'] (the core cast of the Short 07 example)"
+}

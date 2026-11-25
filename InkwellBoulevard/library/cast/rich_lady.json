@@ -1,0 +1,77 @@
+{
+ "id": "rich_lady",
+ "name": "Pearl Ashby",
+ "group": "rich_party",
+ "role": "rich old lady",
+ "personality": "Imperious; the dog is the boss.",
+ "signature": {
+  "prop": "small_dog",
+  "desc": "a tiny dog in her arms; pearls"
+ },
+ "tags": [
+  "rich",
+  "woman",
+  "70s",
+  "lilac-silver curls",
+  "pink suit",
+  "pearls",
+  "tiny dog"
+ ],
+ "body": {
+  "w": 0.3,
+  "h": 0.42,
+  "d": 0.24,
+  "top": 0.92,
+  "bottom": 1.08,
+  "leg": 0.42
+ },
+ "skin": "#6f4a3a",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.07,
+  "brow_len": 0.25,
+  "mouth_w": 1.05,
+  "decals": [
+   "wrinkles",
+   "beauty_mark"
+  ]
+ },
+ "hair": {
+  "shape": "curly_bob",
+  "map": "short",
+  "color": "#dcd6ea"
+ },
+ "outfit": {
+  "color": "#ff8fa3",
+  "collar": "round",
+  "collar_color": "#fbf8f1",
+  "placket": true,
+  "bottom": "#ff8fa3",
+  "fabric": "rough_linen"
+ },
+ "shoes": "#fbf8f1",
+ "sole": "#ff8fa3",
+ "wrist": {
+  "L": [
+   "bangle_gold"
+  ]
+ },
+ "parts": {
+  "items": [
+   {
+    "kind": "pearls"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.3,
+  "swagger": 1.3,
+  "bob": 0.03,
+  "lean": -0.06
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "cocky",
+  "mouth": "neutral"
+ }
+}

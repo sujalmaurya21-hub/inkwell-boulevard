@@ -1,0 +1,77 @@
+{
+ "id": "boat_mechanic",
+ "name": "Marisol Tide",
+ "group": "swamp_marina",
+ "role": "boat mechanic",
+ "personality": "Practical; swears at engines in three languages; never wrong about a motor.",
+ "signature": {
+  "prop": "propeller",
+  "desc": "a bronze boat propeller carried like a trophy"
+ },
+ "tags": [
+  "marina",
+  "mechanic",
+  "woman",
+  "30s",
+  "top-knot",
+  "coveralls",
+  "strong"
+ ],
+ "body": {
+  "w": 0.32,
+  "h": 0.43,
+  "d": 0.25,
+  "top": 1.08,
+  "bottom": 0.95,
+  "leg": 0.45
+ },
+ "skin": "#b38a6c",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.1,
+  "brow_len": 0.25,
+  "mouth_w": 1.2,
+  "decals": [
+   "freckles"
+  ]
+ },
+ "hair": {
+  "shape": "top_bun",
+  "map": "short",
+  "color": "#4a2c1c",
+  "cap_shell": true
+ },
+ "outfit": {
+  "color": "#3d6fa8",
+  "inner": "#f4f1ea",
+  "collar": "shirt",
+  "collar_color": "#3d6fa8",
+  "placket": true,
+  "pockets": true,
+  "grease": true,
+  "fabric": "denim_fabric",
+  "fabric_scale": 0.12
+ },
+ "shoes": "#4a3a30",
+ "sole": "#1e1a16",
+ "parts": {
+  "items": [
+   {
+    "kind": "hoops",
+    "color": "#c9ccd3",
+    "r": 0.1
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.42,
+  "swagger": 1.1,
+  "bob": 0.08,
+  "lean": 0.04
+ },
+ "expression": {
+  "eyes": "open",
+  "brows": "angry",
+  "mouth": "smirk"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "id": "gull",
+ "kind": "gull",
+ "name": "Mrs. Squawk",
+ "group": "animals",
+ "personality": "Screams at nothing, constantly.",
+ "wing": "#a8b0b8",
+ "tags": [
+  "beach",
+  "bird",
+  "small"
+ ]
+}

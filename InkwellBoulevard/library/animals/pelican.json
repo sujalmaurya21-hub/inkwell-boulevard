@@ -1,0 +1,14 @@
+{
+ "id": "pelican",
+ "kind": "pelican",
+ "name": "Gulpy",
+ "group": "animals",
+ "personality": "Steals sandwiches; swallows them whole.",
+ "color": "#8d857a",
+ "wing": "#6d665c",
+ "tags": [
+  "marina",
+  "bird",
+  "big bill"
+ ]
+}

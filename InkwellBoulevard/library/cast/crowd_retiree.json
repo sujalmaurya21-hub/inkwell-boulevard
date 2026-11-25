@@ -1,0 +1,72 @@
+{
+ "id": "crowd_retiree",
+ "name": "Walt Benchley",
+ "group": "crowd",
+ "role": "retiree",
+ "personality": "Feeds the gulls; regrets it.",
+ "signature": {
+  "prop": "walking_stick",
+  "desc": "a walking stick; square glasses"
+ },
+ "tags": [
+  "crowd",
+  "retiree",
+  "man",
+  "70s",
+  "short",
+  "bald with a fringe",
+  "cardigan",
+  "stooped"
+ ],
+ "body": {
+  "w": 0.3,
+  "h": 0.38,
+  "d": 0.25,
+  "top": 0.88,
+  "bottom": 1.08,
+  "leg": 0.36
+ },
+ "skin": "#8e6450",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.1,
+  "brow_len": 0.25,
+  "mouth_w": 1.0,
+  "decals": [
+   "wrinkles"
+  ]
+ },
+ "hair": {
+  "map": "fringe",
+  "color": "#e8e4dc"
+ },
+ "outfit": {
+  "color": "#d8cfb8",
+  "cardigan": "#7f8f72",
+  "collar": "shirt",
+  "collar_color": "#d8cfb8",
+  "bottom": "#8a7a68",
+  "fabric": "rough_linen"
+ },
+ "shoes": "#6b4a32",
+ "sole": "#2a1d17",
+ "parts": {
+  "items": [
+   {
+    "kind": "glasses_square",
+    "color": "#5a4a3a"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.24,
+  "swagger": 0.4,
+  "bob": 0.03,
+  "lean": 0.14
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "sad",
+  "mouth": "neutral"
+ }
+}

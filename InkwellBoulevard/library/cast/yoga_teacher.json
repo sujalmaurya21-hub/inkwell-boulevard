@@ -1,0 +1,66 @@
+{
+ "id": "yoga_teacher",
+ "name": "Sunny Vale",
+ "group": "beach_gym",
+ "role": "yoga instructor",
+ "personality": "So calm it is unsettling.",
+ "signature": {
+  "prop": "yoga_mat",
+  "desc": "a rolled lilac yoga mat"
+ },
+ "tags": [
+  "beach",
+  "yoga",
+  "woman",
+  "30s",
+  "slim",
+  "top bun"
+ ],
+ "body": {
+  "w": 0.23,
+  "h": 0.43,
+  "d": 0.19,
+  "top": 0.95,
+  "bottom": 0.95,
+  "leg": 0.5
+ },
+ "skin": "#6f4a3a",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.07,
+  "brow_len": 0.25,
+  "mouth_w": 1.1,
+  "decals": []
+ },
+ "hair": {
+  "shape": "top_bun",
+  "map": "short",
+  "color": "#c98d5a"
+ },
+ "outfit": {
+  "color": "#c8b6f0",
+  "tank": true,
+  "bottom": "#b9a5f0",
+  "bottom_z": -0.45,
+  "bottom_fly": false,
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#fbf8f1",
+ "sole": "#c8b6f0",
+ "wrist": {
+  "R": [
+   "bangle_gold"
+  ]
+ },
+ "walk": {
+  "stride": 0.4,
+  "swagger": 0.6,
+  "bob": 0.06,
+  "lean": 0.0
+ },
+ "expression": {
+  "eyes": "closed",
+  "brows": "neutral",
+  "mouth": "smile"
+ }
+}

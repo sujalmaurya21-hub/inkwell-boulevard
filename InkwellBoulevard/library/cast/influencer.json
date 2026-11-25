@@ -1,0 +1,83 @@
+{
+ "id": "influencer",
+ "name": "Lexi Glow",
+ "group": "rich_party",
+ "role": "influencer",
+ "personality": "Performs every moment; narrates her lunch to the ring light.",
+ "signature": {
+  "prop": "ring_light",
+  "desc": "a ring light on a pole with her phone in the middle"
+ },
+ "tags": [
+  "rich",
+  "party",
+  "woman",
+  "20s",
+  "platinum ponytail",
+  "phone",
+  "tall"
+ ],
+ "body": {
+  "w": 0.23,
+  "h": 0.44,
+  "d": 0.19,
+  "top": 1.0,
+  "bottom": 0.95,
+  "leg": 0.54
+ },
+ "skin": "#f3d9c4",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.075,
+  "brow_len": 0.24,
+  "mouth_w": 1.15,
+  "decals": [
+   "blush"
+  ]
+ },
+ "hair": {
+  "shape": "high_pony",
+  "map": "short",
+  "color": "#efe2c0",
+  "tips": "#d9c49a"
+ },
+ "outfit": {
+  "color": "#fbf8f1",
+  "tank": true,
+  "bottom": "#2fb8a6",
+  "bottom_z": -0.56,
+  "bottom_fly": false,
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#ffffff",
+ "sole": "#2fb8a6",
+ "wrist": {
+  "L": [
+   "bangle_gold"
+  ]
+ },
+ "parts": {
+  "items": [
+   {
+    "kind": "sunglasses",
+    "color": "#1d1a24",
+    "frame": "#fbf8f1"
+   },
+   {
+    "kind": "hoops",
+    "r": 0.15
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.42,
+  "swagger": 1.7,
+  "bob": 0.09,
+  "lean": -0.02
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "raised",
+  "mouth": "grin"
+ }
+}

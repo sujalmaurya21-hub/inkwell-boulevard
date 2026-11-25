@@ -1,0 +1,16 @@
+{
+ "id": "small_dog",
+ "kind": "small_dog",
+ "name": "Biscuit",
+ "group": "animals",
+ "personality": "The real boss of Pearl Ashby.",
+ "color": "#f6f1ea",
+ "accent": "#e8d8c4",
+ "collar": "#ff6f91",
+ "tags": [
+  "rich",
+  "dog",
+  "tiny",
+  "pink collar"
+ ]
+}

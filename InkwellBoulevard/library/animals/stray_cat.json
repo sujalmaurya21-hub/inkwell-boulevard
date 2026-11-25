@@ -1,0 +1,14 @@
+{
+ "id": "stray_cat",
+ "kind": "stray_cat",
+ "name": "Alley",
+ "group": "animals",
+ "personality": "Judges everyone from the dumpster.",
+ "color": "#8a8f98",
+ "accent": "#5a5f68",
+ "tags": [
+  "street",
+  "cat",
+  "grey tabby"
+ ]
+}

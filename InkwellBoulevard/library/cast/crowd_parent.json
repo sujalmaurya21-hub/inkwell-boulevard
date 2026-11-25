@@ -1,0 +1,65 @@
+{
+ "id": "crowd_parent",
+ "name": "Becca Tote",
+ "group": "crowd",
+ "role": "parent",
+ "personality": "Has snacks for everyone; patience for no one.",
+ "signature": {
+  "prop": "balloon",
+  "desc": "a balloon on a string (the kid let go of it once already)"
+ },
+ "tags": [
+  "crowd",
+  "parent",
+  "woman",
+  "30s",
+  "messy top bun",
+  "cardigan",
+  "balloon"
+ ],
+ "body": {
+  "w": 0.29,
+  "h": 0.42,
+  "d": 0.23,
+  "top": 0.94,
+  "bottom": 1.06,
+  "leg": 0.44
+ },
+ "skin": "#f3dccb",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.08,
+  "brow_len": 0.25,
+  "mouth_w": 1.15,
+  "decals": [
+   "freckles"
+  ]
+ },
+ "hair": {
+  "shape": "top_bun",
+  "map": "short",
+  "color": "#b5733f",
+  "cap_shell": true
+ },
+ "outfit": {
+  "color": "#e8d9b8",
+  "cardigan": "#8fa9b8",
+  "collar": "round",
+  "collar_color": "#e8d9b8",
+  "bottom": "#6a7a8a",
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#c98d5a",
+ "sole": "#e8d9b8",
+ "walk": {
+  "stride": 0.36,
+  "swagger": 0.8,
+  "bob": 0.06,
+  "lean": 0.06
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "sad",
+  "mouth": "smile"
+ }
+}

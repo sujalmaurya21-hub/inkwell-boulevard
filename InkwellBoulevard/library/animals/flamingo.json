@@ -1,0 +1,14 @@
+{
+ "id": "flamingo",
+ "kind": "flamingo",
+ "name": "Fifi",
+ "group": "animals",
+ "personality": "Stands on one leg out of spite.",
+ "color": "#ff8fa3",
+ "tags": [
+  "beach",
+  "bird",
+  "pink",
+  "tall"
+ ]
+}

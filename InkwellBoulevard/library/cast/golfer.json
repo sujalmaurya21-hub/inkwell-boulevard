@@ -1,0 +1,68 @@
+{
+ "id": "golfer",
+ "name": "Chip Fairway",
+ "group": "rich_party",
+ "role": "golfer",
+ "personality": "Competitive at everything, including breakfast.",
+ "signature": {
+  "prop": "golf_club",
+  "desc": "a golf club"
+ },
+ "tags": [
+  "rich",
+  "golf",
+  "man",
+  "50s",
+  "argyle vest",
+  "white visor over an afro"
+ ],
+ "body": {
+  "w": 0.3,
+  "h": 0.44,
+  "d": 0.24,
+  "top": 0.95,
+  "bottom": 1.04,
+  "leg": 0.45
+ },
+ "skin": "#6f4a3a",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.1,
+  "brow_len": 0.25,
+  "mouth_w": 1.2,
+  "decals": []
+ },
+ "hair": {
+  "shape": "afro",
+  "color": "#4a2c1c"
+ },
+ "outfit": {
+  "color": "#a9d4f0",
+  "print": "argyle",
+  "print_a": "#ffd05a",
+  "print_b": "#fbf6ee",
+  "print_scale": 2.4,
+  "collar": "polo",
+  "collar_color": "#fbf8f1",
+  "bottom": "#e3d6ba",
+  "fabric": "waffle_pique_cotton"
+ },
+ "shoes": "#fbf8f1",
+ "sole": "#5a3a28",
+ "hat": {
+  "style": "visor",
+  "color": "#fbf8f1",
+  "band": "#3d6fa8"
+ },
+ "walk": {
+  "stride": 0.36,
+  "swagger": 1.2,
+  "bob": 0.04,
+  "lean": 0.0
+ },
+ "expression": {
+  "eyes": "squint",
+  "brows": "cocky",
+  "mouth": "smirk"
+ }
+}

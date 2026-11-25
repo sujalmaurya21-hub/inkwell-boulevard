@@ -1,0 +1,80 @@
+{
+ "id": "tourist_mom",
+ "name": "Linda Pruitt",
+ "group": "beach_gym",
+ "role": "tourist (mom)",
+ "personality": "Sunscreen evangelist.",
+ "signature": {
+  "prop": "tote",
+  "desc": "a beach tote; a giant floppy sun hat"
+ },
+ "tags": [
+  "beach",
+  "tourist",
+  "woman",
+  "50s",
+  "sundress",
+  "sunglasses",
+  "pink straw hat tipped back"
+ ],
+ "body": {
+  "w": 0.3,
+  "h": 0.42,
+  "d": 0.24,
+  "top": 0.9,
+  "bottom": 1.1,
+  "leg": 0.44
+ },
+ "skin": "#8e6450",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.08,
+  "brow_len": 0.25,
+  "mouth_w": 1.15,
+  "decals": [
+   "blush"
+  ]
+ },
+ "hair": {
+  "shape": "bob",
+  "map": "short",
+  "color": "#c4833f"
+ },
+ "outfit": {
+  "color": "#7fd3ff",
+  "print": "floral",
+  "print_a": "#ffd05a",
+  "print_b": "#ff6f91",
+  "print_scale": 3.0,
+  "collar": "round",
+  "collar_color": "#fbf6ee",
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#fbf6ee",
+ "sole": "#7fd3ff",
+ "hat": {
+  "style": "straw",
+  "color": "#ffc2d4",
+  "band": "#3fb7a8",
+  "tilt": 0.28,
+  "lift": 0.12
+ },
+ "parts": {
+  "items": [
+   {
+    "kind": "sunglasses_up"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.36,
+  "swagger": 0.9,
+  "bob": 0.06,
+  "lean": 0.0
+ },
+ "expression": {
+  "eyes": "open",
+  "brows": "raised",
+  "mouth": "smile"
+ }
+}

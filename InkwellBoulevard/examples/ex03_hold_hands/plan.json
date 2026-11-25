@@ -1,0 +1,12 @@
+{
+ "name": "ex03_hold_hands",
+ "module": "ex03_hold_hands",
+ "fps": 30,
+ "end": 150,
+ "shots": [["A", 0, 43, null], ["B", 43, 150, "cut"]],
+ "audio": "sample.wav",
+ "words": "words.json",
+ "captions": true,
+ "plan_on_words": {"A": "You can hold hands.", "B": "You can text and call each other when you're apart. But be careful.",
+                   "accent": {"frame": 120, "word": "careful", "action": "Gary's face drops"}}
+}

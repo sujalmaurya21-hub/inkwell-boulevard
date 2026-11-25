@@ -1,0 +1,73 @@
+{
+ "id": "icecream_man",
+ "name": "Freddy Swirl",
+ "group": "city",
+ "role": "ice-cream truck driver",
+ "personality": "Too cheerful for the heat.",
+ "signature": {
+  "prop": "icecream_cone",
+  "desc": "a double-scoop cone; a paper hat"
+ },
+ "tags": [
+  "city",
+  "ice cream",
+  "man",
+  "40s",
+  "round",
+  "mint striped shirt",
+  "pink visor",
+  "apron"
+ ],
+ "body": {
+  "w": 0.4,
+  "h": 0.42,
+  "d": 0.32,
+  "top": 0.86,
+  "bottom": 1.15,
+  "leg": 0.4
+ },
+ "skin": "#f0d6c2",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.1,
+  "brow_len": 0.25,
+  "mouth_w": 1.3,
+  "decals": []
+ },
+ "hair": {
+  "map": "short",
+  "color": "#4a2c1c"
+ },
+ "outfit": {
+  "color": "#8fd3c7",
+  "print": "stripes",
+  "print_a": "#ffb3cd",
+  "print_scale": 2.2,
+  "collar": "camp",
+  "collar_color": "#ffb3cd",
+  "apron": "#fff1c4",
+  "bottom": "#3d6fa8",
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#ff8fa3",
+ "sole": "#fbf8f1",
+ "hat": {
+  "style": "visor",
+  "color": "#ff8fa3",
+  "band": "#ff8fa3"
+ },
+ "parts": {
+  "items": []
+ },
+ "walk": {
+  "stride": 0.34,
+  "swagger": 1.4,
+  "bob": 0.1,
+  "lean": -0.04
+ },
+ "expression": {
+  "eyes": "happy",
+  "brows": "raised",
+  "mouth": "grin"
+ }
+}

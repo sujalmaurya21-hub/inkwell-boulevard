@@ -1,0 +1,74 @@
+{
+ "id": "bouncer",
+ "name": "Big Teo",
+ "group": "street",
+ "role": "bouncer",
+ "personality": "Says no in four languages.",
+ "signature": {
+  "prop": "velvet_rope",
+  "desc": "a coil of red velvet rope"
+ },
+ "tags": [
+  "street",
+  "club",
+  "man",
+  "30s",
+  "very wide",
+  "shaved head",
+  "sunglasses",
+  "dark-teal beanie",
+  "purple suit"
+ ],
+ "body": {
+  "w": 0.52,
+  "h": 0.5,
+  "d": 0.4,
+  "top": 1.18,
+  "bottom": 0.92,
+  "leg": 0.44
+ },
+ "skin": "#f3dccb",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.14,
+  "brow_len": 0.25,
+  "mouth_w": 1.2,
+  "decals": []
+ },
+ "outfit": {
+  "color": "#5a4a7a",
+  "collar": "round",
+  "collar_color": "#3a3a46",
+  "bottom": "#3a3a46",
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#3a3a46",
+ "sole": "#fbf6ee",
+ "parts": {
+  "items": [
+   {
+    "kind": "sunglasses"
+   },
+   {
+    "kind": "earpiece"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.34,
+  "swagger": 0.8,
+  "bob": 0.04,
+  "lean": 0.0
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "angry",
+  "mouth": "neutral"
+ },
+ "hat": {
+  "style": "beanie",
+  "color": "#2f4f5a",
+  "band": "#2f4f5a",
+  "pom": false
+ }
+}

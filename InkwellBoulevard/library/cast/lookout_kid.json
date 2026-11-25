@@ -1,0 +1,69 @@
+{
+ "id": "lookout_kid",
+ "name": "Pip",
+ "group": "street",
+ "role": "lookout on a bike",
+ "personality": "Whistles at everything.",
+ "signature": {
+  "prop": "bmx",
+  "desc": "a small teal BMX bike"
+ },
+ "tags": [
+  "street",
+  "kid",
+  "teen",
+  "small",
+  "striped tee",
+  "bike helmet"
+ ],
+ "body": {
+  "w": 0.22,
+  "h": 0.34,
+  "d": 0.18,
+  "top": 0.92,
+  "bottom": 0.95,
+  "leg": 0.36
+ },
+ "skin": "#f0d6c2",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.08,
+  "brow_len": 0.25,
+  "mouth_w": 1.1,
+  "decals": [
+   "freckles"
+  ]
+ },
+ "hair": {
+  "map": "short",
+  "color": "#4a2c1c"
+ },
+ "outfit": {
+  "color": "#3d6fa8",
+  "print": "stripes",
+  "print_a": "#fbf6ee",
+  "print_scale": 2.4,
+  "collar": "round",
+  "collar_color": "#fbf6ee",
+  "bottom": "#e3d6ba",
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#e2424f",
+ "sole": "#fbf6ee",
+ "hat": {
+  "style": "helmet",
+  "color": "#5ec8c0",
+  "band": "#fbf6ee"
+ },
+ "walk": {
+  "stride": 0.36,
+  "swagger": 1.3,
+  "bob": 0.12,
+  "lean": 0.0
+ },
+ "expression": {
+  "eyes": "open",
+  "brows": "raised",
+  "mouth": "smile"
+ }
+}

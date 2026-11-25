@@ -1,0 +1,82 @@
+{
+ "id": "pawn_owner",
+ "name": "Morty Pell",
+ "group": "street",
+ "role": "pawn shop owner",
+ "personality": "Every object is worth less than you think.",
+ "signature": {
+  "prop": "camera",
+  "desc": "a camera he is appraising (worth less than you think)"
+ },
+ "tags": [
+  "street",
+  "shop",
+  "man",
+  "60s",
+  "tall",
+  "thin",
+  "glasses",
+  "bald"
+ ],
+ "body": {
+  "w": 0.26,
+  "h": 0.47,
+  "d": 0.21,
+  "top": 0.92,
+  "bottom": 1.0,
+  "leg": 0.5
+ },
+ "skin": "#8e6450",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.11,
+  "brow_len": 0.25,
+  "mouth_w": 1.15,
+  "decals": [
+   "wrinkles"
+  ]
+ },
+ "hair": {
+  "map": "fringe",
+  "color": "#b8b2a8"
+ },
+ "outfit": {
+  "color": "#f2ead8",
+  "collar": "shirt",
+  "collar_color": "#f2ead8",
+  "cardigan": "#7a8a5a",
+  "bottom": "#5a4a3a",
+  "fabric": "waffle_pique_cotton"
+ },
+ "shoes": "#3a2a22",
+ "sole": "#1e1610",
+ "wrist": {
+  "L": [
+   "watch"
+  ]
+ },
+ "parts": {
+  "items": [
+   {
+    "kind": "glasses_square",
+    "color": "#3a2a22"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.3,
+  "swagger": 0.6,
+  "bob": 0.04,
+  "lean": 0.08
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "sad",
+  "mouth": "frown"
+ },
+ "hat": {
+  "style": "beret",
+  "color": "#7a2f3a",
+  "band": "#7a2f3a"
+ }
+}

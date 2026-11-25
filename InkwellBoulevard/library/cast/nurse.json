@@ -1,0 +1,74 @@
+{
+ "id": "nurse",
+ "name": "Ada Mensah",
+ "group": "city",
+ "role": "nurse",
+ "personality": "Tired, kind, unshockable.",
+ "signature": {
+  "prop": "clipboard",
+  "desc": "a clipboard; a stethoscope round the neck"
+ },
+ "tags": [
+  "city",
+  "hospital",
+  "woman",
+  "40s",
+  "scrubs",
+  "big puff"
+ ],
+ "body": {
+  "w": 0.28,
+  "h": 0.42,
+  "d": 0.22,
+  "top": 0.95,
+  "bottom": 1.02,
+  "leg": 0.45
+ },
+ "skin": "#8e6450",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.08,
+  "brow_len": 0.25,
+  "mouth_w": 1.15,
+  "decals": []
+ },
+ "hair": {
+  "shape": "top_bun",
+  "map": "short",
+  "color": "#4a2c1c",
+  "cap_shell": true,
+  "size": 1.45
+ },
+ "outfit": {
+  "color": "#5ec8c0",
+  "scrubs": true,
+  "bottom": "#5ec8c0",
+  "bottom_fly": false,
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#fbf8f1",
+ "sole": "#5ec8c0",
+ "wrist": {
+  "L": [
+   "watch_black"
+  ]
+ },
+ "parts": {
+  "items": [
+   {
+    "kind": "stethoscope"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.38,
+  "swagger": 0.7,
+  "bob": 0.06,
+  "lean": 0.04
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "sad",
+  "mouth": "smile"
+ }
+}

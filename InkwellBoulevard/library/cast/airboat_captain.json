@@ -1,0 +1,70 @@
+{
+ "id": "airboat_captain",
+ "name": "Cap'n Rusty",
+ "group": "swamp_marina",
+ "role": "airboat captain",
+ "personality": "Tall tales about gators, each one longer.",
+ "signature": {
+  "prop": "ear_defenders",
+  "desc": "orange ear defenders"
+ },
+ "tags": [
+  "swamp",
+  "airboat",
+  "man",
+  "50s",
+  "beard",
+  "flannel",
+  "trucker cap"
+ ],
+ "body": {
+  "w": 0.32,
+  "h": 0.44,
+  "d": 0.26,
+  "top": 1.02,
+  "bottom": 1.0,
+  "leg": 0.44
+ },
+ "skin": "#f3dccb",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.12,
+  "brow_len": 0.25,
+  "mouth_w": 1.2,
+  "decals": [
+   "beard"
+  ],
+  "beard_color": "#8a5a36"
+ },
+ "hair": {
+  "map": "short",
+  "color": "#8a5a36"
+ },
+ "outfit": {
+  "color": "#b5423a",
+  "print": "check",
+  "print_a": "#2a2530",
+  "print_scale": 2.4,
+  "tank": true,
+  "bottom": "#5a6b7a",
+  "fabric": "rough_linen"
+ },
+ "shoes": "#5a4030",
+ "sole": "#2a1d17",
+ "hat": {
+  "style": "trucker",
+  "color": "#ffd05a",
+  "brim": "#2f5d55"
+ },
+ "walk": {
+  "stride": 0.36,
+  "swagger": 1.5,
+  "bob": 0.06,
+  "lean": -0.03
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "raised",
+  "mouth": "grin"
+ }
+}

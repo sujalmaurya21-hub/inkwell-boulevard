@@ -1,0 +1,10 @@
+{
+ "name": "ex02_icecream",
+ "module": "ex02_icecream",
+ "fps": 30,
+ "end": 90,
+ "shots": [["A", 0, 90, null]],
+ "audio": null,
+ "words": null,
+ "captions": false
+}

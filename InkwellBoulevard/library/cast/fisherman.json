@@ -1,0 +1,66 @@
+{
+ "id": "fisherman",
+ "name": "Hank Reel",
+ "group": "swamp_marina",
+ "role": "fisherman",
+ "personality": "Patient; smells of bait.",
+ "signature": {
+  "prop": "fishing_rod",
+  "desc": "a fishing rod with its line"
+ },
+ "tags": [
+  "marina",
+  "fisherman",
+  "man",
+  "60s",
+  "visor",
+  "mustache",
+  "bib overalls"
+ ],
+ "body": {
+  "w": 0.33,
+  "h": 0.43,
+  "d": 0.27,
+  "top": 0.9,
+  "bottom": 1.08,
+  "leg": 0.42
+ },
+ "skin": "#6f4a3a",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.11,
+  "brow_len": 0.25,
+  "mouth_w": 1.2,
+  "decals": [
+   "mustache_wide"
+  ],
+  "beard_color": "#d8d2c8"
+ },
+ "hair": {
+  "map": "fringe",
+  "color": "#d8d2c8"
+ },
+ "outfit": {
+  "color": "#a9c6e8",
+  "bib": "#2f5a3a",
+  "fabric": "rough_linen"
+ },
+ "shoes": "#2f5a3a",
+ "sole": "#1e1a16",
+ "hat": {
+  "style": "visor",
+  "color": "#7c7a52",
+  "band": "#7c7a52"
+ },
+ "walk": {
+  "stride": 0.3,
+  "swagger": 0.7,
+  "bob": 0.04,
+  "lean": 0.06
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "neutral",
+  "mouth": "smile"
+ }
+}

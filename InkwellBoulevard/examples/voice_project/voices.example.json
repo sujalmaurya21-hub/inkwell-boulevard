@@ -1,0 +1,12 @@
+{
+  "model_id": "eleven_v4",
+  "output_format": "mp3_44100_128",
+  "output_wav": "vo/vo_raw.wav",
+  "ffmpeg": null,
+  "speech_rms_dbfs": -20.0,
+  "default_settings": {"stability": 0.38, "similarity_boost": 0.75, "style": 0.3, "speed": 1.0},
+  "gaps": {"lead": 0.0, "same": 0.25, "turn": 0.25, "paragraph": 0.25, "interrupt": 0.05},
+  "roles": {
+    "NARRATOR": {"voice_id": "PUT-YOUR-CHOSEN-VOICE-ID-HERE", "voice_name": "", "settings": {}, "note": "copy this file to voices.json"}
+  }
+}

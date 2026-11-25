@@ -1,0 +1,76 @@
+{
+ "id": "lifeguard",
+ "name": "Coral Reyes",
+ "group": "beach_gym",
+ "role": "lifeguard",
+ "personality": "Vigilant; whistles at the sea itself.",
+ "signature": {
+  "prop": "rescue_float",
+  "desc": "a red rescue float; a whistle on a cord"
+ },
+ "tags": [
+  "beach",
+  "lifeguard",
+  "woman",
+  "20s",
+  "athletic",
+  "visor",
+  "ponytail"
+ ],
+ "body": {
+  "w": 0.27,
+  "h": 0.43,
+  "d": 0.21,
+  "top": 1.05,
+  "bottom": 0.95,
+  "leg": 0.49
+ },
+ "skin": "#6f4a3a",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.09,
+  "brow_len": 0.25,
+  "mouth_w": 1.15,
+  "decals": []
+ },
+ "hair": {
+  "shape": "high_pony",
+  "map": "short",
+  "color": "#3a2418",
+  "tips": "#6b4a32"
+ },
+ "outfit": {
+  "color": "#e2424f",
+  "tank": true,
+  "bottom": "#e2424f",
+  "bottom_fly": false,
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#fbf8f1",
+ "sole": "#e2424f",
+ "hat": {
+  "style": "visor",
+  "color": "#fbf6ee",
+  "band": "#e2424f"
+ },
+ "parts": {
+  "items": [
+   {
+    "kind": "whistle",
+    "color": "#fbf6ee",
+    "end": "#ffd05a"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.42,
+  "swagger": 1.0,
+  "bob": 0.07,
+  "lean": 0.03
+ },
+ "expression": {
+  "eyes": "open",
+  "brows": "angry",
+  "mouth": "neutral"
+ }
+}

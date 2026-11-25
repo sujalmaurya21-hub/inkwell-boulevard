@@ -1,0 +1,344 @@
+{
+ "source": "https://polyhaven.com",
+ "license": "CC0 1.0 Universal (public domain)",
+ "textures": {
+  "road_damaged_clean": {
+   "url": "https://polyhaven.com/a/road_damaged_clean",
+   "files": {
+    "diff": "assets/cc0/textures/road_damaged_clean/diff.jpg",
+    "nor": "assets/cc0/textures/road_damaged_clean/nor.jpg",
+    "rough": "assets/cc0/textures/road_damaged_clean/rough.jpg"
+   }
+  },
+  "asphalt_02": {
+   "url": "https://polyhaven.com/a/asphalt_02",
+   "files": {
+    "diff": "assets/cc0/textures/asphalt_02/diff.jpg",
+    "nor": "assets/cc0/textures/asphalt_02/nor.jpg",
+    "rough": "assets/cc0/textures/asphalt_02/rough.jpg"
+   }
+  },
+  "concrete_pavement": {
+   "url": "https://polyhaven.com/a/concrete_pavement",
+   "files": {
+    "diff": "assets/cc0/textures/concrete_pavement/diff.jpg",
+    "nor": "assets/cc0/textures/concrete_pavement/nor.jpg",
+    "rough": "assets/cc0/textures/concrete_pavement/rough.jpg"
+   }
+  },
+  "square_tiles_03": {
+   "url": "https://polyhaven.com/a/square_tiles_03",
+   "files": {
+    "diff": "assets/cc0/textures/square_tiles_03/diff.jpg",
+    "nor": "assets/cc0/textures/square_tiles_03/nor.jpg",
+    "rough": "assets/cc0/textures/square_tiles_03/rough.jpg"
+   }
+  },
+  "coast_sand_04": {
+   "url": "https://polyhaven.com/a/coast_sand_04",
+   "files": {
+    "diff": "assets/cc0/textures/coast_sand_04/diff.jpg",
+    "nor": "assets/cc0/textures/coast_sand_04/nor.jpg",
+    "rough": "assets/cc0/textures/coast_sand_04/rough.jpg"
+   }
+  },
+  "sand_01": {
+   "url": "https://polyhaven.com/a/sand_01",
+   "files": {
+    "diff": "assets/cc0/textures/sand_01/diff.jpg",
+    "nor": "assets/cc0/textures/sand_01/nor.jpg",
+    "rough": "assets/cc0/textures/sand_01/rough.jpg"
+   }
+  },
+  "wood_floor_deck": {
+   "url": "https://polyhaven.com/a/wood_floor_deck",
+   "files": {
+    "diff": "assets/cc0/textures/wood_floor_deck/diff.jpg",
+    "nor": "assets/cc0/textures/wood_floor_deck/nor.jpg",
+    "rough": "assets/cc0/textures/wood_floor_deck/rough.jpg"
+   }
+  },
+  "white_stucco_02": {
+   "url": "https://polyhaven.com/a/white_stucco_02",
+   "files": {
+    "diff": "assets/cc0/textures/white_stucco_02/diff.jpg",
+    "nor": "assets/cc0/textures/white_stucco_02/nor.jpg",
+    "rough": "assets/cc0/textures/white_stucco_02/rough.jpg"
+   }
+  },
+  "plastered_wall_04": {
+   "url": "https://polyhaven.com/a/plastered_wall_04",
+   "files": {
+    "diff": "assets/cc0/textures/plastered_wall_04/diff.jpg",
+    "nor": "assets/cc0/textures/plastered_wall_04/nor.jpg",
+    "rough": "assets/cc0/textures/plastered_wall_04/rough.jpg"
+   }
+  },
+  "concrete_floor_01": {
+   "url": "https://polyhaven.com/a/concrete_floor_01",
+   "files": {
+    "diff": "assets/cc0/textures/concrete_floor_01/diff.jpg",
+    "nor": "assets/cc0/textures/concrete_floor_01/nor.jpg",
+    "rough": "assets/cc0/textures/concrete_floor_01/rough.jpg"
+   }
+  },
+  "rubber_tiles": {
+   "url": "https://polyhaven.com/a/rubber_tiles",
+   "files": {
+    "diff": "assets/cc0/textures/rubber_tiles/diff.jpg",
+    "nor": "assets/cc0/textures/rubber_tiles/nor.jpg",
+    "rough": "assets/cc0/textures/rubber_tiles/rough.jpg"
+   }
+  },
+  "wood_planks": {
+   "url": "https://polyhaven.com/a/wood_planks",
+   "files": {
+    "diff": "assets/cc0/textures/wood_planks/diff.jpg",
+    "nor": "assets/cc0/textures/wood_planks/nor.jpg",
+    "rough": "assets/cc0/textures/wood_planks/rough.jpg"
+   }
+  },
+  "denim_fabric": {
+   "url": "https://polyhaven.com/a/denim_fabric",
+   "files": {
+    "diff": "assets/cc0/textures/denim_fabric/diff.jpg",
+    "nor": "assets/cc0/textures/denim_fabric/nor.jpg",
+    "rough": "assets/cc0/textures/denim_fabric/rough.jpg"
+   }
+  },
+  "rough_linen": {
+   "url": "https://polyhaven.com/a/rough_linen",
+   "files": {
+    "diff": "assets/cc0/textures/rough_linen/diff.jpg",
+    "nor": "assets/cc0/textures/rough_linen/nor.jpg",
+    "rough": "assets/cc0/textures/rough_linen/rough.jpg"
+   }
+  },
+  "cotton_jersey": {
+   "url": "https://polyhaven.com/a/cotton_jersey",
+   "files": {
+    "diff": "assets/cc0/textures/cotton_jersey/diff.jpg",
+    "nor": "assets/cc0/textures/cotton_jersey/nor.jpg",
+    "rough": "assets/cc0/textures/cotton_jersey/rough.jpg"
+   }
+  },
+  "waffle_pique_cotton": {
+   "url": "https://polyhaven.com/a/waffle_pique_cotton",
+   "files": {
+    "diff": "assets/cc0/textures/waffle_pique_cotton/diff.jpg",
+    "nor": "assets/cc0/textures/waffle_pique_cotton/nor.jpg",
+    "rough": "assets/cc0/textures/waffle_pique_cotton/rough.jpg"
+   }
+  },
+  "terrazzo_tiles": {
+   "url": "https://polyhaven.com/a/terrazzo_tiles",
+   "files": {
+    "diff": "assets/cc0/textures/terrazzo_tiles/diff.jpg",
+    "nor": "assets/cc0/textures/terrazzo_tiles/nor.jpg",
+    "rough": "assets/cc0/textures/terrazzo_tiles/rough.jpg"
+   }
+  },
+  "clay_roof_tiles": {
+   "url": "https://polyhaven.com/a/clay_roof_tiles",
+   "files": {
+    "diff": "assets/cc0/textures/clay_roof_tiles/diff.jpg",
+    "nor": "assets/cc0/textures/clay_roof_tiles/nor.jpg",
+    "rough": "assets/cc0/textures/clay_roof_tiles/rough.jpg"
+   }
+  },
+  "painted_metal_shutter": {
+   "url": "https://polyhaven.com/a/painted_metal_shutter",
+   "files": {
+    "diff": "assets/cc0/textures/painted_metal_shutter/diff.jpg",
+    "nor": "assets/cc0/textures/painted_metal_shutter/nor.jpg",
+    "rough": "assets/cc0/textures/painted_metal_shutter/rough.jpg"
+   }
+  },
+  "leather_white": {
+   "url": "https://polyhaven.com/a/leather_white",
+   "files": {
+    "diff": "assets/cc0/textures/leather_white/diff.jpg",
+    "nor": "assets/cc0/textures/leather_white/nor.jpg",
+    "rough": "assets/cc0/textures/leather_white/rough.jpg"
+   }
+  },
+  "terry_cloth": {
+   "url": "https://polyhaven.com/a/terry_cloth",
+   "files": {
+    "diff": "assets/cc0/textures/terry_cloth/diff.jpg",
+    "nor": "assets/cc0/textures/terry_cloth/nor.jpg",
+    "rough": "assets/cc0/textures/terry_cloth/rough.jpg"
+   }
+  },
+  "checkered_pavement_tiles": {
+   "url": "https://polyhaven.com/a/checkered_pavement_tiles",
+   "files": {
+    "diff": "assets/cc0/textures/checkered_pavement_tiles/diff.jpg",
+    "nor": "assets/cc0/textures/checkered_pavement_tiles/nor.jpg",
+    "rough": "assets/cc0/textures/checkered_pavement_tiles/rough.jpg"
+   }
+  },
+  "brushed_concrete": {
+   "url": "https://polyhaven.com/a/brushed_concrete",
+   "files": {
+    "diff": "assets/cc0/textures/brushed_concrete/diff.jpg",
+    "nor": "assets/cc0/textures/brushed_concrete/nor.jpg",
+    "rough": "assets/cc0/textures/brushed_concrete/rough.jpg"
+   }
+  }
+ },
+ "models": {
+  "cardboard_box_01": {
+   "url": "https://polyhaven.com/a/cardboard_box_01",
+   "gltf": "assets/cc0/models/cardboard_box_01/cardboard_box_01.gltf"
+  },
+  "plastic_crate_01": {
+   "url": "https://polyhaven.com/a/plastic_crate_01",
+   "gltf": "assets/cc0/models/plastic_crate_01/plastic_crate_01.gltf"
+  },
+  "potted_plant_01": {
+   "url": "https://polyhaven.com/a/potted_plant_01",
+   "gltf": "assets/cc0/models/potted_plant_01/potted_plant_01.gltf"
+  },
+  "potted_plant_02": {
+   "url": "https://polyhaven.com/a/potted_plant_02",
+   "gltf": "assets/cc0/models/potted_plant_02/potted_plant_02.gltf"
+  },
+  "potted_plant_04": {
+   "url": "https://polyhaven.com/a/potted_plant_04",
+   "gltf": "assets/cc0/models/potted_plant_04/potted_plant_04.gltf"
+  },
+  "planter_box_01": {
+   "url": "https://polyhaven.com/a/planter_box_01",
+   "gltf": "assets/cc0/models/planter_box_01/planter_box_01.gltf"
+  },
+  "metal_trash_can": {
+   "url": "https://polyhaven.com/a/metal_trash_can",
+   "gltf": "assets/cc0/models/metal_trash_can/metal_trash_can.gltf"
+  },
+  "trashbag": {
+   "url": "https://polyhaven.com/a/trashbag",
+   "gltf": "assets/cc0/models/trashbag/trashbag.gltf"
+  },
+  "wine_bottles_01": {
+   "url": "https://polyhaven.com/a/wine_bottles_01",
+   "gltf": "assets/cc0/models/wine_bottles_01/wine_bottles_01.gltf"
+  },
+  "painted_wooden_bench": {
+   "url": "https://polyhaven.com/a/painted_wooden_bench",
+   "gltf": "assets/cc0/models/painted_wooden_bench/painted_wooden_bench.gltf"
+  },
+  "outdoor_table_chair_set_01": {
+   "url": "https://polyhaven.com/a/outdoor_table_chair_set_01",
+   "gltf": "assets/cc0/models/outdoor_table_chair_set_01/outdoor_table_chair_set_01.gltf"
+  },
+  "bar_chair_round_01": {
+   "url": "https://polyhaven.com/a/bar_chair_round_01",
+   "gltf": "assets/cc0/models/bar_chair_round_01/bar_chair_round_01.gltf"
+  },
+  "boombox": {
+   "url": "https://polyhaven.com/a/boombox",
+   "gltf": "assets/cc0/models/boombox/boombox.gltf"
+  },
+  "barrel_03": {
+   "url": "https://polyhaven.com/a/barrel_03",
+   "gltf": "assets/cc0/models/barrel_03/barrel_03.gltf"
+  },
+  "plastic_monobloc_chair_01": {
+   "url": "https://polyhaven.com/a/plastic_monobloc_chair_01",
+   "gltf": "assets/cc0/models/plastic_monobloc_chair_01/plastic_monobloc_chair_01.gltf"
+  },
+  "wicker_basket_01": {
+   "url": "https://polyhaven.com/a/wicker_basket_01",
+   "gltf": "assets/cc0/models/wicker_basket_01/wicker_basket_01.gltf"
+  },
+  "wooden_crate_01": {
+   "url": "https://polyhaven.com/a/wooden_crate_01",
+   "gltf": "assets/cc0/models/wooden_crate_01/wooden_crate_01.gltf"
+  },
+  "utility_box_01": {
+   "url": "https://polyhaven.com/a/utility_box_01",
+   "gltf": "assets/cc0/models/utility_box_01/utility_box_01.gltf"
+  },
+  "plastic_bottle_gallon": {
+   "url": "https://polyhaven.com/a/plastic_bottle_gallon",
+   "gltf": "assets/cc0/models/plastic_bottle_gallon/plastic_bottle_gallon.gltf"
+  },
+  "steel_frame_shelves_01": {
+   "url": "https://polyhaven.com/a/steel_frame_shelves_01",
+   "gltf": "assets/cc0/models/steel_frame_shelves_01/steel_frame_shelves_01.gltf"
+  },
+  "wooden_display_shelves_01": {
+   "url": "https://polyhaven.com/a/wooden_display_shelves_01",
+   "gltf": "assets/cc0/models/wooden_display_shelves_01/wooden_display_shelves_01.gltf"
+  },
+  "food_lime_01": {
+   "url": "https://polyhaven.com/a/food_lime_01",
+   "gltf": "assets/cc0/models/food_lime_01/food_lime_01.gltf"
+  },
+  "food_apple_01": {
+   "url": "https://polyhaven.com/a/food_apple_01",
+   "gltf": "assets/cc0/models/food_apple_01/food_apple_01.gltf"
+  },
+  "street_lamp_01": {
+   "url": "https://polyhaven.com/a/street_lamp_01",
+   "gltf": "assets/cc0/models/street_lamp_01/street_lamp_01.gltf"
+  },
+  "street_lamp_02": {
+   "url": "https://polyhaven.com/a/street_lamp_02",
+   "gltf": "assets/cc0/models/street_lamp_02/street_lamp_02.gltf"
+  },
+  "fire_hydrant": {
+   "url": "https://polyhaven.com/a/fire_hydrant",
+   "gltf": "assets/cc0/models/fire_hydrant/fire_hydrant.gltf"
+  },
+  "ceiling_fan": {
+   "url": "https://polyhaven.com/a/ceiling_fan",
+   "gltf": "assets/cc0/models/ceiling_fan/ceiling_fan.gltf"
+  },
+  "metal_stool_01": {
+   "url": "https://polyhaven.com/a/metal_stool_01",
+   "gltf": "assets/cc0/models/metal_stool_01/metal_stool_01.gltf"
+  },
+  "plastic_crate_02": {
+   "url": "https://polyhaven.com/a/plastic_crate_02",
+   "gltf": "assets/cc0/models/plastic_crate_02/plastic_crate_02.gltf"
+  },
+  "plastic_crate_03": {
+   "url": "https://polyhaven.com/a/plastic_crate_03",
+   "gltf": "assets/cc0/models/plastic_crate_03/plastic_crate_03.gltf"
+  },
+  "side_table_01": {
+   "url": "https://polyhaven.com/a/side_table_01",
+   "gltf": "assets/cc0/models/side_table_01/side_table_01.gltf"
+  },
+  "planter_box_02": {
+   "url": "https://polyhaven.com/a/planter_box_02",
+   "gltf": "assets/cc0/models/planter_box_02/planter_box_02.gltf"
+  },
+  "planter_pot_clay": {
+   "url": "https://polyhaven.com/a/planter_pot_clay",
+   "gltf": "assets/cc0/models/planter_pot_clay/planter_pot_clay.gltf"
+  },
+  "power_box_01": {
+   "url": "https://polyhaven.com/a/power_box_01",
+   "gltf": "assets/cc0/models/power_box_01/power_box_01.gltf"
+  },
+  "utility_box_02": {
+   "url": "https://polyhaven.com/a/utility_box_02",
+   "gltf": "assets/cc0/models/utility_box_02/utility_box_02.gltf"
+  },
+  "wooden_bucket_01": {
+   "url": "https://polyhaven.com/a/wooden_bucket_01",
+   "gltf": "assets/cc0/models/wooden_bucket_01/wooden_bucket_01.gltf"
+  },
+  "portable_cassette_player": {
+   "url": "https://polyhaven.com/a/portable_cassette_player",
+   "gltf": "assets/cc0/models/portable_cassette_player/portable_cassette_player.gltf"
+  },
+  "coffee_table_round_01": {
+   "url": "https://polyhaven.com/a/coffee_table_round_01",
+   "gltf": "assets/cc0/models/coffee_table_round_01/coffee_table_round_01.gltf"
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "id": "gas_attendant",
+ "name": "Rudy Pump",
+ "group": "city",
+ "role": "gas station attendant",
+ "personality": "Polite, bored, cleans windscreens nobody asked for.",
+ "signature": {
+  "prop": "squeegee",
+  "desc": "a squeegee"
+ },
+ "tags": [
+  "city",
+  "gas station",
+  "man",
+  "teen",
+  "uniform polo",
+  "backwards cap"
+ ],
+ "body": {
+  "w": 0.25,
+  "h": 0.4,
+  "d": 0.2,
+  "top": 0.92,
+  "bottom": 0.98,
+  "leg": 0.45
+ },
+ "skin": "#f3dccb",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.09,
+  "brow_len": 0.25,
+  "mouth_w": 1.15,
+  "decals": []
+ },
+ "hair": {
+  "map": "short",
+  "color": "#4a2c1c"
+ },
+ "outfit": {
+  "color": "#2fa89a",
+  "collar": "polo",
+  "collar_color": "#fbf6ee",
+  "placket": true,
+  "bottom": "#2a2530",
+  "fabric": "waffle_pique_cotton"
+ },
+ "shoes": "#2a2530",
+ "sole": "#fbf6ee",
+ "flags": [
+  "name_tag"
+ ],
+ "hat": {
+  "style": "cap_back",
+  "color": "#2fa89a",
+  "brim": "#fbf6ee"
+ },
+ "walk": {
+  "stride": 0.38,
+  "swagger": 0.8,
+  "bob": 0.07,
+  "lean": 0.02
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "flat",
+  "mouth": "neutral"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "id": "beach_vendor",
+ "name": "Dale Cooler",
+ "group": "beach_gym",
+ "role": "beach vendor",
+ "personality": "Sells cold drinks and hotter gossip.",
+ "signature": {
+  "prop": "cooler_box",
+  "desc": "a cooler box on a strap"
+ },
+ "tags": [
+  "beach",
+  "vendor",
+  "man",
+  "50s",
+  "bucket hat",
+  "cooler on a strap",
+  "sunburn"
+ ],
+ "body": {
+  "w": 0.34,
+  "h": 0.42,
+  "d": 0.27,
+  "top": 0.85,
+  "bottom": 1.12,
+  "leg": 0.42
+ },
+ "skin": "#f3dccb",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.11,
+  "brow_len": 0.25,
+  "mouth_w": 1.3,
+  "decals": [
+   "blush"
+  ],
+  "beard_color": "#d8d2c8"
+ },
+ "hair": {
+  "map": "short",
+  "color": "#d8d2c8"
+ },
+ "outfit": {
+  "color": "#ffd05a",
+  "print": "stripes",
+  "print_a": "#fbf6ee",
+  "print_scale": 2.6,
+  "collar": "polo",
+  "collar_color": "#ffd05a",
+  "placket": true,
+  "bottom": "#fbf6ee",
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#8a6a4a",
+ "sole": "#3a2c22",
+ "hat": {
+  "style": "bucket",
+  "color": "#ff9b6a",
+  "band": "#ff6f91"
+ },
+ "walk": {
+  "stride": 0.34,
+  "swagger": 1.2,
+  "bob": 0.08,
+  "lean": 0.05
+ },
+ "expression": {
+  "eyes": "happy",
+  "brows": "raised",
+  "mouth": "grin"
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "id": "guard",
+ "name": "Gerald Moss",
+ "group": "law",
+ "role": "security guard",
+ "personality": "Takes the mall very seriously.",
+ "signature": {
+  "prop": "flashlight",
+  "desc": "a big flashlight"
+ },
+ "tags": [
+  "law",
+  "security",
+  "man",
+  "50s",
+  "heavy",
+  "grey uniform",
+  "cap"
+ ],
+ "body": {
+  "w": 0.42,
+  "h": 0.46,
+  "d": 0.33,
+  "top": 0.86,
+  "bottom": 1.18,
+  "leg": 0.4
+ },
+ "skin": "#b38a6c",
+ "face": {
+  "lash": false,
+  "brow_thick": 0.12,
+  "brow_len": 0.25,
+  "mouth_w": 1.2,
+  "decals": [
+   "mustache_wide"
+  ],
+  "beard_color": "#5a4a3a"
+ },
+ "hair": {
+  "map": "short",
+  "color": "#5a4a3a"
+ },
+ "outfit": {
+  "color": "#8a8f98",
+  "collar": "shirt",
+  "collar_color": "#8a8f98",
+  "placket": true,
+  "pockets": true,
+  "bottom": "#4a4e56",
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#16141c",
+ "sole": "#16141c",
+ "flags": [
+  "belt",
+  "radio"
+ ],
+ "hat": {
+  "style": "headset_cap",
+  "color": "#4a4e56",
+  "band": "#ff8a3d"
+ },
+ "walk": {
+  "stride": 0.32,
+  "swagger": 0.9,
+  "bob": 0.05,
+  "lean": -0.05
+ },
+ "expression": {
+  "eyes": "squint",
+  "brows": "angry",
+  "mouth": "neutral"
+ }
+}

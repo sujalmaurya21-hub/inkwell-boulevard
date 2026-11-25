@@ -1,0 +1,78 @@
+{
+ "id": "tattoo_artist",
+ "name": "Rosa Quill",
+ "group": "street",
+ "role": "tattoo artist",
+ "personality": "Deadpan; judges your design.",
+ "signature": {
+  "prop": "tattoo_machine",
+  "desc": "a tattoo machine with its cord"
+ },
+ "tags": [
+  "street",
+  "artist",
+  "woman",
+  "30s",
+  "black bob",
+  "flash print"
+ ],
+ "body": {
+  "w": 0.26,
+  "h": 0.43,
+  "d": 0.21,
+  "top": 0.95,
+  "bottom": 0.98,
+  "leg": 0.47
+ },
+ "skin": "#fbf8f1",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.1,
+  "brow_len": 0.25,
+  "mouth_w": 1.1,
+  "decals": [
+   "beauty_mark"
+  ]
+ },
+ "hair": {
+  "shape": "bob",
+  "map": "short",
+  "color": "#4a2c1c"
+ },
+ "outfit": {
+  "color": "#3a3046",
+  "tank": true,
+  "print": "floral",
+  "print_a": "#e2424f",
+  "print_b": "#ffd05a",
+  "print_scale": 3.2,
+  "bottom": "#3a3046",
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#24222a",
+ "sole": "#e2424f",
+ "wrist": {
+  "L": [
+   "bangle_pink"
+  ]
+ },
+ "parts": {
+  "items": [
+   {
+    "kind": "earrings_stud",
+    "color": "#c9ccd3"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.38,
+  "swagger": 0.9,
+  "bob": 0.06,
+  "lean": -0.02
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "flat",
+  "mouth": "neutral"
+ }
+}

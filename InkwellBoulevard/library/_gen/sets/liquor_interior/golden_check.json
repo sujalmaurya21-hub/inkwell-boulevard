@@ -1,0 +1,17 @@
+{
+ "wide": {
+  "issues": [],
+  "render_s_50pct": 62.4,
+  "head_frac": 0.052
+ },
+ "medium": {
+  "issues": [],
+  "render_s_50pct": 48.6,
+  "head_frac": 0.137
+ },
+ "close": {
+  "issues": [],
+  "render_s_50pct": 1.8,
+  "head_frac": 0.297
+ }
+}

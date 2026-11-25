@@ -1,0 +1,80 @@
+{
+ "id": "getaway_driver",
+ "name": "Lu Vance",
+ "group": "street",
+ "role": "getaway driver",
+ "personality": "Calm, chews gum, never takes off the driving gloves.",
+ "signature": {
+  "prop": "keys_ring",
+  "desc": "car keys on a big ring"
+ },
+ "tags": [
+  "street",
+  "driver",
+  "woman",
+  "30s",
+  "high ponytail",
+  "racing jacket",
+  "driving goggles"
+ ],
+ "body": {
+  "w": 0.25,
+  "h": 0.43,
+  "d": 0.2,
+  "top": 0.98,
+  "bottom": 0.94,
+  "leg": 0.48
+ },
+ "skin": "#f0d6c2",
+ "face": {
+  "lash": true,
+  "brow_thick": 0.08,
+  "brow_len": 0.25,
+  "mouth_w": 1.1,
+  "decals": [
+   "beauty_mark"
+  ]
+ },
+ "hair": {
+  "shape": "high_pony",
+  "map": "short",
+  "color": "#4a2c1c",
+  "tips": "#5a3a22"
+ },
+ "outfit": {
+  "color": "#e2424f",
+  "panels": "#fbf6ee",
+  "zip": true,
+  "collar": "shirt",
+  "collar_color": "#e2424f",
+  "bottom": "#2a2530",
+  "fabric": "cotton_jersey"
+ },
+ "shoes": "#2a2530",
+ "sole": "#fbf6ee",
+ "wrist": {
+  "L": [
+   "watch_black"
+  ]
+ },
+ "parts": {
+  "items": [
+   {
+    "kind": "sunglasses_up",
+    "color": "#ff7a3a",
+    "frame": "#2a2530"
+   }
+  ]
+ },
+ "walk": {
+  "stride": 0.4,
+  "swagger": 1.2,
+  "bob": 0.07,
+  "lean": 0.0
+ },
+ "expression": {
+  "eyes": "half",
+  "brows": "flat",
+  "mouth": "smirk"
+ }
+}
