@@ -14,8 +14,29 @@ import sys
 import time
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
-BLENDER = os.path.join(ROOT, "tools", "blender", "blender.exe")
 PY = sys.executable
+DIS = 8
+
+
+def _find_blender():
+    for name in ("blender", "blender.exe"):
+        p = os.path.join(ROOT, "tools", "blender", name)
+        if os.path.exists(p):
+            return p
+    raise SystemExit(f"Blender binary not found under {os.path.join(ROOT, 'tools', 'blender')}")
+
+
+def _shot_range(shots, idx):
+    _, a, b, tin = shots[idx]
+    if tin == "dissolve":
+        a -= DIS // 2
+    if idx + 1 < len(shots) and shots[idx + 1][3] == "dissolve":
+        b += DIS // 2
+    return a, b
+
+
+def _shot_complete(shot_dir, a, b):
+    return all(os.path.exists(os.path.join(shot_dir, f"f{f:04d}.jpg")) for f in range(a, b))
 
 
 def arg(name, default):
@@ -25,6 +46,9 @@ def arg(name, default):
 def main():
     ex = os.path.abspath(sys.argv[1])
     scale, samples = arg("--scale", "50"), arg("--samples", "16")
+    resume = "--resume" in sys.argv
+    quiet = "--quiet" in sys.argv
+    blender = _find_blender()
     plan = json.load(open(os.path.join(ex, "plan.json"), encoding="utf-8"))
     times = {}
     t0 = time.time()
@@ -43,13 +67,24 @@ def main():
         for s in plan["shots"][1:]:                 # the plan cuts on words: each cut must sit on a word onset
             near = min(words, key=lambda w: abs(w["t"] * plan["fps"] - s[1]))
             print(f"cut to {s[0]} at frame {s[1]} -> word '{near['w']}' at frame {near['t'] * plan['fps']:.1f}")
-    for sid, a, b, _ in plan["shots"]:
+    shots = plan["shots"]
+    total_shots = len(shots)
+    for idx, (sid, _a, _b, _) in enumerate(shots):
+        a, b = _shot_range(shots, idx)
+        shot_dir = os.path.join(ex, "renders", sid)
+        if resume and _shot_complete(shot_dir, a, b):
+            print(f"[{idx + 1:02d}/{total_shots:02d}] {sid} ({b - a} frames) cached")
+            times[f"render_{sid}"] = 0.0
+            continue
         t1 = time.time()
-        subprocess.run([BLENDER, "-b", "--factory-startup", "--python-exit-code", "1", "-P",
+        print(f"[{idx + 1:02d}/{total_shots:02d}] Rendering {sid} (f{a:04d}..f{b - 1:04d}, {b - a} frames, scale={scale}%, samples={samples})...", flush=True)
+        subprocess.run([blender, "-b", "--factory-startup", "--python-exit-code", "1", "-P",
                         os.path.join(ROOT, "code", "engine", "render_shot.py"), "--", plan["module"], sid,
-                        os.path.join(ex, "renders", sid), scale, samples], check=True,
-                       stdout=subprocess.DEVNULL if "--quiet" in sys.argv else None)
-        times[f"render_{sid}"] = round(time.time() - t1, 1)
+                        shot_dir, scale, samples], check=True,
+                       stdout=subprocess.DEVNULL if quiet else None)
+        dt = round(time.time() - t1, 1)
+        times[f"render_{sid}"] = dt
+        print(f"[{idx + 1:02d}/{total_shots:02d}] Done {sid} in {dt}s", flush=True)
     t1 = time.time()
     subprocess.run([PY, "-I", os.path.join(ROOT, "code", "tools", "assemble.py"), ex], check=True)
     times["assemble_qa"] = round(time.time() - t1, 1)

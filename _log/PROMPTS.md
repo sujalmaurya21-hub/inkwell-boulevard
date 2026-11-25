@@ -59,4 +59,23 @@ If a score doesn't move for 3 rounds, change the approach, not the numbers, and 
 [Attached: board_37_safezone.jpg]
 ```
 
+---
+
+## Prompt 05 — 2026-11-25 13:52 (Round 2 Approval — Lock All 37 Frames)
+
+```text
+Keep this 37 frames in the story
+[Attached: board_37_safezone.jpg (Round 2)]
+```
+
+---
+
+## Prompt 06 — 2026-11-25 13:59 (Proceed to Step 6 ★ Half-Res Full Render & QA)
+
+```text
+Proceed to Step 6 ★ (Half-Res Full Render, Captions, -14 LUFS Mix & QA on Colab T4).
+```
+
+
+
 

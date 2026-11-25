@@ -1,7 +1,7 @@
 # HANDOFF — Inkwell Boulevard Short (`short_decoy`)
 
 **Last updated:** 2026-11-25  
-**Current stage:** **Step 5 — Round 1 Visual Audit & Full 37-Shot Director Polish Complete** — Ready for Round 2 single-test-frame re-render (`board_37_safezone.jpg`) on Google Colab Tesla T4 GPU.
+**Current stage:** **Step 5 ★ Locked (Round 2 `board_37_safezone.jpg` approved — ~8.5/10)** — Ready for **Step 6 ★ Half-Res Full Render + Assembly + Critic Review** on Google Colab Tesla T4 GPU.
 
 ---
 
@@ -23,30 +23,35 @@
 | **2 ★** | Voice-over, word timings & captions | **Approved (Option A)** | `voice.wav`, `voice.srt`, `code/tools/words_from_srt.py`, `examples/short_decoy/words.json` |
 | **3 ★** | Plan on the words (`PLAN.md` + `plan.json`) | **Approved** | `examples/short_decoy/PLAN.md`, `examples/short_decoy/plan.json` |
 | **4** | Cast & sets from `library/CATALOG.md` | **Verified (100% library assets)** | 10 library characters + 2 animals + 6 library sets + custom Inkwell story props |
-| **5 ★** | Shot module + single test frames (all 37 shots) | **Round 1 audited & rewritten — ready for Round 2 test-frame render** | `code/examples/short_decoy.py`, `code/tools/test_frames.py` |
-| **6 ★** | Critic loop (half-res renders + 2 critics) | Pending Round 2 test-frame sign-off | Next after test-frame board passes clean |
-| **7** | Assemble, grade, captions, `-14 LUFS` | Pending Step 6 | `examples/short_decoy/out/short_decoy.mp4` |
-| **8 ★** | QA (`qa.json` pass + frame inspection) | Pending Step 7 | `examples/short_decoy/out/qa.json` |
+| **5 ★** | Shot module + single test frames (all 37 shots) | **Approved & Locked (Round 2 `8.5/10`)** | `code/examples/short_decoy.py`, `code/tools/test_frames.py` |
+| **6 ★** | Critic loop (half-res render + 2 critics) | **Active — Ready to run on Colab T4** | `code/tools/pipeline.py` (Linux + `--resume` ready) |
+| **7** | Assemble, grade, captions, `-14 LUFS` | Runs automatically via `pipeline.py` | `examples/short_decoy/out/short_decoy.mp4` |
+| **8 ★** | QA (`qa.json` pass + final frame check) | Pending Step 6/7 output | `examples/short_decoy/out/qa.json` |
 
 ---
 
-## 3. Round 1 Visual Audit Summary (Completed 2026-11-25)
-- **What passed in Round 1:** Caption-band clearance (`0` faces under 70% band), night/day/golden mood arc, `bank_lobby` vault lighting, `marina` night sky/moon (`S21`), `beach_boulevard` golden light.
-- **What was fixed in Round 1 Director Polish (`code/examples/short_decoy.py`):**
-  1. **Head/hat overlaps eliminated** (`S05`, `S12`, `S14`, `S17`, `S30`, `S32`, `S34`, `S37`): widened spacing to `0.80–0.88 m` with verified `HORIZONTAL 36mm` frustum math.
-  2. **Furniture clips eliminated:** `S06`/`S29` moved behind `bank_lobby` writing island over a spread-out tactical map; `S23` moved off the 3-crate pile onto a clean crate with a visibly popped-open briefcase.
-  3. **Approach changes on broken shots:** `S19`/`S20` relocated to open east dark cypress water (zero neon-pink airboat benches!) with floating briefcase, wrist-chain, water ripples & crash debris; `S02`/`S18`/`S22` re-angled diagonally so characters and floating decoy both read clearly (and Hank's shocked face + `fx.sweat` reads in `S22`); `S35` switched to front-3/4 marching column toward camera; `S37` moved Boone/Clay behind `BBWall` with Gulpy the `pelican` waddling right across the seawall cap (`z=0.68`) in clear view!
-  4. **Hero custom story props + 3D FX + life:** Added Inkwell-outlined tactical island map (plus wrong-way arrow map in `S33`), laminated ID card, pink heart love letter (`S12`), gold/red theatre ticket (`S13`), long unpaid tailor's bill (`S14`), silver wrist-chain (`S17`–`S22`), 3D `fx.sweat` (`S10`, `S11`, `S22`, `S25`–`S28`), paper `fx.burst` (`S25`), coffee steam `fx.smoke` (`S32`), 4 distinct camera angles in `pawn_shop`, tighter wides (`S03`, `S07`, `S08`, `S24`, `S25`, `S31`, `S36`), and background HQ officers/guards.
-- **Static AST audit after rewrite:** `PASS` (`37/37` shots, `cast=91`, `animals=6`, `libprops=28`, `hero_custom_props=36`, `3D_FX=10`, `camkeys=37`).
+## 3. Round 2 Visual Sign-Off (Completed 2026-11-25)
+- **Score jump:** Round 1 `5.5 / 10` → Round 2 **`8.5 / 10`** (`+3.0`).
+- **Locked per user approval:** All 37 shots kept in `code/examples/short_decoy.py` untouched.
+- **Confirmed wins:** `37/37` caption-safe, zero head/hat overlaps, pink airboat removed (`S19`/`S20`), custom Inkwell story props legible (`S04`, `S12`–`S14`, `S17`, `S23`, `S30`, `S33`), 3D sweat/burst/steam FX clean (`S10`, `S11`, `S22`, `S25`–`S28`, `S32`), all 4 rivals centered in `S35`.
+- **Optional micro-polish notes (logged, untouched unless requested):** `S37` pelican slightly grazes Clay's lower cheek on `BBWallCap`; `S06`/`S29` heads peek right above the marble desk rim.
+- **Tooling fix:** Updated `code/tools/pipeline.py` to find Linux `tools/blender/blender` automatically and support `--resume` + `[01/37]` progress output.
 
 ---
 
-## 4. Next Action (Run Round 2 Test Frames on Google Colab Tesla T4 GPU)
-After pulling these commits in Colab, re-render all 37 single test frames (without `--resume`, so all updated shots overwrite cleanly):
+## 4. Next Action (Step 6 ★ Half-Res Full Render + Assembly + QA + MP4 Review Sheet on Google Colab Tesla T4)
+Pre-flight check passed (`37/37` shots synced, `0`-frame cut drift, `1,920` dissolve-padded frames, `voice.wav` `60.793 s` vs `60.800 s`). Pull the latest commit in Colab, then run:
 
 ```bash
 __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/10_nvidia.json \
-env -u DISPLAY .venv/bin/python -I code/tools/test_frames.py examples/short_decoy --scale 50 --samples 12 --quiet
+env -u DISPLAY .venv/bin/python -I code/tools/pipeline.py examples/short_decoy --scale 50 --samples 16 --resume --quiet && \
+env -u DISPLAY .venv/bin/python -I code/tools/review_mp4.py examples/short_decoy
 ```
 
-Paste `examples/short_decoy/test_frames/board_37_safezone.jpg` back for Round 2 verification before moving to Step 6 half-res video rendering.
+Outputs saved to:
+- `examples/short_decoy/out/short_decoy.mp4` (`540×960` half-res review cut with burned-in Montserrat ExtraBold captions & `-14 LUFS` voice)
+- `examples/short_decoy/out/qa.json` (must show `"pass": true`)
+- `examples/short_decoy/out/review_37_mp4.jpg` (37-frame contact sheet extracted directly from the assembled MP4 for Step 6 ★ two-critic inspection)
+- `examples/short_decoy/out/times.json` (per-shot render timings)
+
+

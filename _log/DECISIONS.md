@@ -108,4 +108,19 @@ Every creative, editorial, and technical decision for this Short is logged below
 ## D-20 — Quality Plateau Rule Logged (2026-11-25)
 - **Decision:** Track Round 1 baseline visual assessment (~5.5/10 — solid lighting/caption safety, broken by head overlaps, desk/crate clips, invisible props, pink airboat, and missing S37 pelican) against Round 2 test-frame board; if any shot stalls for 3 rounds, replace the staging/camera approach rather than tweaking numbers.
 
+## D-21 — Round 2 Visual Sign-Off (~8.5/10) & 37-Frame Story Lock (2026-11-25)
+- **Decision:** Locked all `37` shots (`S01`–`S37`) in `code/examples/short_decoy.py` per user approval (*"Keep this 37 frames in the story"*), keeping `code/examples/short_decoy.py` untouched before Step 6 half-res rendering.
+- **Visual delta (Round 1 `5.5/10` → Round 2 `8.5/10`):** Zero head/hat overlaps across all 37 frames, `37/37` caption safe-zone pass, pink airboat eliminated (`S19`/`S20`), crisp custom Inkwell props legible in hands (`S04`, `S12`, `S13`, `S14`, `S17`, `S23`, `S30`, `S33`), 3D sweat/burst/steam FX reading clearly (`S10`, `S11`, `S22`, `S25`–`S28`, `S32`), and all 4 rivals centered in `S35`.
+- **Optional micro-polish notes flagged for user awareness (not changed without sign-off):** In `S37`, Gulpy the pelican crosses close enough to camera on `BBWallCap` to graze Clay's lower cheek; in `S06`/`S29`, Boone/Clay/Glen peek just over the marble desk rim.
+
+## D-22 — Cross-Platform Linux/Colab Support & `--resume` in `code/tools/pipeline.py` (2026-11-25)
+- **Decision:** Replaced the hardcoded `tools/blender/blender.exe` path in `code/tools/pipeline.py` with `_find_blender()` (checking `blender` then `blender.exe`), added `--resume` (skipping shots whose full dissolve-padded frame range already exists in `renders/<sid>/`), and added `[01/37]` per-shot progress output. Zero changes to `code/engine/*.py`.
+- **Rationale:** Without this fix, `code/tools/pipeline.py` would fail immediately on Linux/Google Colab with `FileNotFoundError` looking for `blender.exe`, and `--resume` protects the 1,824-frame Colab render against session disconnects.
+
+## D-23 — Step 6 ★ Pre-Flight Audit & MP4 Caption-Review Extractor (`code/tools/review_mp4.py`) (2026-11-25)
+- **Decision:** Ran full pre-flight parity check across `plan.json`, `code/examples/short_decoy.py`, `words.json`, and `voice.wav` (`37/37` shots identical, `0`-frame max cut drift, `60.793 s` audio vs `60.800 s` picture, `1,920` total dissolve-padded frames) and added `code/tools/review_mp4.py` to extract 1 frame per shot directly from `examples/short_decoy/out/short_decoy.mp4` into `examples/short_decoy/out/review_37_mp4.jpg` alongside `qa.json`.
+- **Rationale:** Lets the user run one Colab block for Step 6 ★ and immediately return both `qa.json` and the burned-in caption/grade review board (`review_37_mp4.jpg`) for our two-critic review before committing to the 100% full-res final render.
+
+
+
 
